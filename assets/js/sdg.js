@@ -3728,24 +3728,31 @@ function initialiseSerieses(args) {
     }
 }
 
-  // Erzeugt den Callback für eine y-Achse.
-//   minMax: Achse geht mindestens bis zu diesem Wert ("minimaler Max-Wert")
-//   maxMax: Achse geht höchstens bis zu diesem Wert ("maximaler Max-Wert")
-// Beide sind optional: null, undefined oder NaN bedeutet "keine Grenze".
+  // Erzeugt den afterDataLimits-Callback für eine y-Achse.
+//   minMax: oberes Ende nie unter diesem Wert  ("minimaler Max-Wert")
+//   maxMax: oberes Ende nie über diesem Wert   ("maximaler Max-Wert")
+//   minMin: unteres Ende nie unter diesem Wert ("minimaler Min-Wert")
+//   maxMin: unteres Ende nie über diesem Wert  ("maximaler Min-Wert")
+// Alle optional: null, undefined, leer oder NaN bedeutet "keine Grenze".
 function limitAxis(minMax, maxMax, minMin, maxMin) {
-  var hasminMax = Number.isFinite(minMax);
-  var hasmaxMax = Number.isFinite(maxMax);
-  var hasminMin = Number.isFinite(minMin);
-  var hasmaxMin = Number.isFinite(maxMin);
+  minMax = parseFloat(minMax);
+  maxMax = parseFloat(maxMax);
+  minMin = parseFloat(minMin);
+  maxMin = parseFloat(maxMin);
+
+  var hasMinMax = Number.isFinite(minMax);
+  var hasMaxMax = Number.isFinite(maxMax);
+  var hasMinMin = Number.isFinite(minMin);
+  var hasMaxMin = Number.isFinite(maxMin);
 
   return function (scale) {
-    var top = scale.max;
+    var top  = scale.max;
     var down = scale.min;
 
-    if (hasminMax) top = Math.max(top, minMax);   // nie unter minMax
-    if (hasmaxMax) top = Math.min(top, maxMax);   // nie über maxMax
-    if (hasminMin) down = Math.max(top, minMin);   // nie unter minMin
-    if (hasmaxMin) down = Math.min(top, maxMin);   // nie über maxMin
+    if (hasMinMax) top  = Math.max(top,  minMax);
+    if (hasMaxMax) top  = Math.min(top,  maxMax);
+    if (hasMinMin) down = Math.max(down, minMin);
+    if (hasMaxMin) down = Math.min(down, maxMin);
 
     scale.max = top;
     scale.min = down;
@@ -4378,7 +4385,12 @@ opensdg.chartTypes.base = function(info) {
                     y: {
                         min: info.graphLimits.minimum,
                         max: info.graphLimits.maximum,
-                        afterDataLimits: limitAxis(info.graphLimits.lowest_maximum, info.graphLimits.heighest_maximum, info.graphLimits.lowest_minimum, info.graphLimits.heighest_minimum),
+                        afterDataLimits: limitAxis(
+                            info.graphLimits.lowest_maximum,
+                            info.graphLimits.highest_maximum,
+                            info.graphLimits.lowest_minimum,
+                            info.graphLimits.highest_minimum
+                        ),
                     }
                 }
             }
