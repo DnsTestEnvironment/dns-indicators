@@ -2,7 +2,7 @@
 //   minMax: Achse geht mindestens bis zu diesem Wert ("minimaler Max-Wert")
 //   maxMax: Achse geht höchstens bis zu diesem Wert ("maximaler Max-Wert")
 // Beide sind optional: null, undefined oder NaN bedeutet "keine Grenze".
-function limitAxisMax(minMax, maxMax, minMin, maxMin) {
+function limitAxis(minMax, maxMax, minMin, maxMin) {
   var hasminMax = Number.isFinite(minMax);
   var hasmaxMax = Number.isFinite(maxMax);
 
@@ -15,7 +15,7 @@ function limitAxisMax(minMax, maxMax, minMin, maxMin) {
     if (hasminMin) down = Math.max(top, minMin);   // nie unter minMax
     if (hasmaxMin) down = Math.min(top, maxMin);   // nie über maxMax
 
-    scale.max = top
+    scale.max = top;
     scale.min = down;
   };
 }

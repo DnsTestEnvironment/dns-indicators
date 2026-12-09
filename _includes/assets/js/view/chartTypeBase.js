@@ -145,7 +145,7 @@ opensdg.chartTypes.base = function(info) {
                     y: {
                         min: info.graphLimits.minimum,
                         max: info.graphLimits.maximum,
-                        afterDataLimits: limitAxisMax(info.graphLimits.lowest_maximum, info.graphLimits.heighest_maximum, info.graphLimits.lowest_minimum, info.graphLimits.heighest_minimum),
+                        afterDataLimits: limitAxis(info.graphLimits.lowest_maximum, info.graphLimits.heighest_maximum, info.graphLimits.lowest_minimum, info.graphLimits.heighest_minimum),
                     }
                 }
             }
