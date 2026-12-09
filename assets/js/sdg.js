@@ -3728,7 +3728,26 @@ function initialiseSerieses(args) {
     }
 }
 
-  /**
+  // Erzeugt den Callback für eine y-Achse.
+//   minMax: Achse geht mindestens bis zu diesem Wert ("minimaler Max-Wert")
+//   maxMax: Achse geht höchstens bis zu diesem Wert ("maximaler Max-Wert")
+// Beide sind optional: null, undefined oder NaN bedeutet "keine Grenze".
+function limitAxisMax(minMax, maxMax) {
+  var hasMin = Number.isFinite(minMax);
+  var hasMax = Number.isFinite(maxMax);
+
+  return function (scale) {
+    var top = scale.max;
+
+    if (hasMin) top = Math.max(top, minMax);   // nie unter minMax
+    if (hasMax) top = Math.min(top, maxMax);   // nie über maxMax
+
+    scale.max = top;
+  };
+}
+
+
+/**
  * @param {Object} config
  * @param {Object} info
  * @return null
@@ -4353,8 +4372,7 @@ opensdg.chartTypes.base = function(info) {
                     y: {
                         min: info.graphLimits.minimum,
                         max: info.graphLimits.maximum,
-                        suggestedMax: info.graphLimits.suggested_maximum,
-                        suggestedMin: info.graphLimits.suggested_minimum,
+                        afterDataLimits: limitAxisMax(info.graphLimits.lowest_maximum, info.graphLimits.heighest_maximum),
                     }
                 }
             }
