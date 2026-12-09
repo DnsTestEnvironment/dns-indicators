@@ -3732,17 +3732,21 @@ function initialiseSerieses(args) {
 //   minMax: Achse geht mindestens bis zu diesem Wert ("minimaler Max-Wert")
 //   maxMax: Achse geht höchstens bis zu diesem Wert ("maximaler Max-Wert")
 // Beide sind optional: null, undefined oder NaN bedeutet "keine Grenze".
-function limitAxisMax(minMax, maxMax) {
-  var hasMin = Number.isFinite(minMax);
-  var hasMax = Number.isFinite(maxMax);
+function limitAxisMax(minMax, maxMax, minMin, maxMin) {
+  var hasminMax = Number.isFinite(minMax);
+  var hasmaxMax = Number.isFinite(maxMax);
 
   return function (scale) {
     var top = scale.max;
+    var down = scale.min;
 
-    if (hasMin) top = Math.max(top, minMax);   // nie unter minMax
-    if (hasMax) top = Math.min(top, maxMax);   // nie über maxMax
+    if (hasminMax) top = Math.max(top, minMax);   // nie unter minMax
+    if (hasmaxMax) top = Math.min(top, maxMax);   // nie über maxMax
+    if (hasminMin) down = Math.max(top, minMin);   // nie unter minMax
+    if (hasmaxMin) down = Math.min(top, maxMin);   // nie über maxMax
 
-    scale.max = top;
+    scale.max = top
+    scale.min = down;
   };
 }
 
@@ -4372,7 +4376,7 @@ opensdg.chartTypes.base = function(info) {
                     y: {
                         min: info.graphLimits.minimum,
                         max: info.graphLimits.maximum,
-                        afterDataLimits: limitAxisMax(info.graphLimits.lowest_maximum, info.graphLimits.heighest_maximum),
+                        afterDataLimits: limitAxisMax(info.graphLimits.lowest_maximum, info.graphLimits.heighest_maximum, info.graphLimits.lowest_minimum, info.graphLimits.heighest_minimum),
                     }
                 }
             }
