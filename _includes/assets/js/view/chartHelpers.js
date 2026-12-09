@@ -1,4 +1,4 @@
-// Erzeugt den afterDataLimits-Callback für eine y-Achse.
+// Erzeugt Callbacks für eine y-Achse.
 //   minMax: oberes Ende nie unter diesem Wert  ("minimaler Max-Wert")
 //   maxMax: oberes Ende nie über diesem Wert   ("maximaler Max-Wert")
 //   minMin: unteres Ende nie unter diesem Wert ("minimaler Min-Wert")
@@ -15,17 +15,33 @@ function limitAxis(minMax, maxMax, minMin, maxMin) {
   var hasMinMin = Number.isFinite(minMin);
   var hasMaxMin = Number.isFinite(maxMin);
 
-  return function (scale) {
-    var top  = scale.max;
-    var down = scale.min;
+  return {
+    // 1. Datenbereich begrenzen (bevor die Teilstriche berechnet werden)
+    afterDataLimits: function (scale) {
+      var top  = scale.max;
+      var down = scale.min;
 
-    if (hasMinMax) top  = Math.max(top,  minMax);
-    if (hasMaxMax) top  = Math.min(top,  maxMax);
-    if (hasMinMin) down = Math.max(down, minMin);
-    if (hasMaxMin) down = Math.min(down, maxMin);
+      if (hasMinMax) top  = Math.max(top,  minMax);
+      if (hasMaxMax) top  = Math.min(top,  maxMax);
+      if (hasMinMin) down = Math.max(down, minMin);
+      if (hasMaxMin) down = Math.min(down, maxMin);
 
-    scale.max = top;
-    scale.min = down;
+      scale.max = top;
+      scale.min = down;
+    },
+
+    // 2. Chart.js rundet die Achse auf den nächsten Teilstrich auf
+    //    (z. B. 110 → 120 bei Schrittweite 20). Hier wird das wieder gekappt.
+    afterBuildTicks: function (scale) {
+      if (hasMaxMax && scale.max > maxMax) {
+        scale.max = maxMax;
+        scale.ticks = scale.ticks.filter(function (t) { return t.value <= maxMax; });
+      }
+      if (hasMinMin && scale.min < minMin) {
+        scale.min = minMin;
+        scale.ticks = scale.ticks.filter(function (t) { return t.value >= minMin; });
+      }
+    }
   };
 }
 
