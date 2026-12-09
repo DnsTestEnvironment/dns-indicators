@@ -5,6 +5,8 @@
 function limitAxis(minMax, maxMax, minMin, maxMin) {
   var hasminMax = Number.isFinite(minMax);
   var hasmaxMax = Number.isFinite(maxMax);
+  var hasminMin = Number.isFinite(minMin);
+  var hasmaxMin = Number.isFinite(maxMin);
 
   return function (scale) {
     var top = scale.max;
@@ -12,8 +14,8 @@ function limitAxis(minMax, maxMax, minMin, maxMin) {
 
     if (hasminMax) top = Math.max(top, minMax);   // nie unter minMax
     if (hasmaxMax) top = Math.min(top, maxMax);   // nie über maxMax
-    if (hasminMin) down = Math.max(top, minMin);   // nie unter minMax
-    if (hasmaxMin) down = Math.min(top, maxMin);   // nie über maxMax
+    if (hasminMin) down = Math.max(top, minMin);   // nie unter minMin
+    if (hasmaxMin) down = Math.min(top, maxMin);   // nie über maxMin
 
     scale.max = top;
     scale.min = down;
