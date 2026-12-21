@@ -43,14 +43,30 @@
     var bold = await doc.embedFont(opts.fonts.bold, { subset: true });
     var black = rgb(0, 0, 0);
 
-    var selected = index.indicators.filter(function (i) { return opts.selected.indexOf(i.id) >= 0; });
-    var total = selected.length + 1, done = 0;
+    var selected = index.indicators.filter(function (i) {
+      return i.available !== false && opts.selected.indexOf(i.id) >= 0;
+    });
+    var front = index.front || [];
+    var total = selected.length + front.length + 1, done = 0;
     var progress = function () { if (opts.onProgress) opts.onProgress(++done, total); };
 
     // 1) Deckblatt
     var coverSrc = await L.PDFDocument.load(await opts.fetchBytes(index.cover));
     (await doc.copyPages(coverSrc, coverSrc.getPageIndices())).forEach(function (p) { doc.addPage(p); });
+    var noNumber = doc.getPageCount();   // Deckblatt ohne Seitenzahl
     progress();
+
+    // Textseiten (Impressum, Hinweise …); stehen vor dem Inhaltsverzeichnis
+    var frontStart = {};
+    for (var f = 0; f < front.length; f++) {
+      var fsrc = await L.PDFDocument.load(await opts.fetchBytes(front[f].file));
+      frontStart[front[f].id] = doc.getPageCount() + 1;
+      var fpages = await doc.copyPages(fsrc, fsrc.getPageIndices());
+      fpages.forEach(function (p) { doc.addPage(p); });
+      if (!front[f].page_number && doc.getPageCount() - fpages.length === noNumber) noNumber = doc.getPageCount();
+      front[f]._first = fpages[0];
+      progress();
+    }
 
     // 2) Inhaltsverzeichnis setzen (zuerst nur Zeilen und Umbrüche, Seitenzahlen später)
     var goals = {};
@@ -59,6 +75,13 @@
     var textWidth = PAGE.right - PAGE.left - codeWidth - numWidth;
     var top = PAGE.height - 102, bottom = 90;
     var tocPages = [[]], y = top - 40, lastGoal = null;
+    front.forEach(function (fr) {
+      if (!fr.toc) return;
+      var lines = wrap(fr.title, regular, size, textWidth + codeWidth);
+      tocPages[0].push({ type: 'front', y: y, front: fr, lines: lines });
+      y -= lines.length * lead + 4;
+    });
+    if (tocPages[0].length) y -= 6;
     selected.forEach(function (ind) {
       var lines = wrap(ind.name, regular, size, textWidth);
       var need = lines.length * lead + 4 + (ind.goal !== lastGoal ? 28 : 0);
@@ -88,7 +111,17 @@
         p.drawText(index.toc_title, { x: PAGE.left, y: top + 8, size: 20, font: bold, color: black });
       }
       items.forEach(function (it) {
-        if (it.type === 'goal') {
+        if (it.type === 'front') {
+          it.lines.forEach(function (line, k) {
+            p.drawText(line, { x: PAGE.left, y: it.y - k * lead, size: size, font: bold, color: black });
+          });
+          var fnum = String(frontStart[it.front.id]);
+          var fy = it.y - (it.lines.length - 1) * lead;
+          p.drawText(fnum, { x: PAGE.right - regular.widthOfTextAtSize(fnum, size), y: fy, size: size,
+                             font: regular, color: black });
+          it.linkRect = [PAGE.left, fy - 3, PAGE.right, it.y + size];
+          it.target = it.front._first;
+        } else if (it.type === 'goal') {
           var g = goals[it.goal];
           p.drawText(it.goal + ' ' + g.title, { x: PAGE.left, y: it.y, size: 12, font: bold,
                                                 color: hexToRgb(rgb, g.color) });
@@ -122,7 +155,7 @@
 
     // 5) Seitenzahlen rechts unten (ab Inhaltsverzeichnis, Deckblatt ohne Zahl)
     doc.getPages().forEach(function (p, i) {
-      if (i < coverPages) return;
+      if (i < noNumber) return;
       var num = String(i + 1);
       p.drawText(num, { x: PAGE.right - regular.widthOfTextAtSize(num, FOOTER.size), y: FOOTER.baseline,
                         size: FOOTER.size, font: regular, color: black });
@@ -132,11 +165,12 @@
     tocPages.forEach(function (items, i) {
       var p = tocPdfPages[i], annots = [];
       items.forEach(function (it) {
-        if (it.type !== 'ind') return;
+        if (it.type !== 'ind' && it.type !== 'front') return;
+        var target = it.type === 'ind' ? firstPageOf[it.ind.id] : it.target;
         annots.push(doc.context.register(doc.context.obj({
           Type: 'Annot', Subtype: 'Link', Border: [0, 0, 0],
           Rect: it.linkRect,
-          Dest: [firstPageOf[it.ind.id].ref, 'XYZ', null, null, null]
+          Dest: [target.ref, 'XYZ', null, null, null]
         })));
       });
       if (annots.length) p.node.set(L.PDFName.of('Annots'), doc.context.obj(annots));
@@ -183,8 +217,8 @@
 
     var form = el('form', { class: 'ir-form', id: 'ir-form' });
     var status = el('p', { class: 'ir-status', role: 'status', 'aria-live': 'polite' });
-    var btnAll = el('button', { type: 'button', class: 'btn btn-default', text: T.selectAll });
-    var btnNone = el('button', { type: 'button', class: 'btn btn-default', text: T.selectNone });
+    var allBox = el('input', { type: 'checkbox', id: 'ir-all' });
+    var allLabel = el('label', { class: 'ir-all', for: 'ir-all' }, [allBox, document.createTextNode(' ' + T.selectAll)]);
     var btnBuild = el('button', { type: 'submit', form: 'ir-form', class: 'btn btn-primary ir-build', text: T.build });
     var count = el('span', { class: 'ir-count' });
 
@@ -199,14 +233,18 @@
           section = ind.section;
           list.appendChild(el('li', { class: 'ir-section', text: ind.section + ' – ' + ind.postulate }));
         }
+        var available = ind.available !== false;
         var cb = el('input', { type: 'checkbox', id: 'ir-' + ind.id, value: ind.id, 'data-goal': g.goal });
-        boxes.push(cb);
-        list.appendChild(el('li', { class: 'ir-item' }, [
+        if (available) boxes.push(cb);
+        else cb.disabled = true;
+        list.appendChild(el('li', available ? { class: 'ir-item' } :
+                            { class: 'ir-item ir-disabled', title: T.notAvailable }, [
           cb, el('label', { for: 'ir-' + ind.id }, [
             el('span', { class: 'ir-code', text: ind.display }), document.createTextNode(' ' + ind.name)
           ])
         ]));
       });
+      if (!inds.some(function (i) { return i.available !== false; })) goalBox.disabled = true;
       goalBox.addEventListener('change', function () {
         boxes.forEach(function (b) { if (+b.dataset.goal === g.goal) b.checked = goalBox.checked; });
         update();
@@ -229,16 +267,21 @@
         var gb = boxes.filter(function (b) { return +b.dataset.goal === g.goal; });
         var n = gb.filter(function (b) { return b.checked; }).length;
         var box = document.getElementById('ir-goal-' + g.goal);
-        box.checked = n === gb.length;
+        box.checked = gb.length > 0 && n === gb.length;
         box.indeterminate = n > 0 && n < gb.length;
       });
       var n = selectedIds().length;
+      allBox.checked = n === boxes.length;
+      allBox.indeterminate = n > 0 && n < boxes.length;
       count.textContent = T.count.replace('{n}', n);
       btnBuild.disabled = n === 0;
     }
     boxes.forEach(function (b) { b.addEventListener('change', update); });
-    btnAll.addEventListener('click', function () { boxes.forEach(function (b) { b.checked = true; }); update(); });
-    btnNone.addEventListener('click', function () { boxes.forEach(function (b) { b.checked = false; }); update(); });
+    allBox.addEventListener('change', function () {
+      var on = allBox.checked;
+      boxes.forEach(function (b) { b.checked = on; });
+      update();
+    });
 
     form.addEventListener('submit', async function (ev) {
       ev.preventDefault();
@@ -267,7 +310,7 @@
       update();
     });
 
-    var toolbar = el('div', { class: 'ir-toolbar' }, [btnAll, btnNone, count, btnBuild]);
+    var toolbar = el('div', { class: 'ir-toolbar' }, [allLabel, count, btnBuild]);
     container.innerHTML = '';
     container.appendChild(toolbar);
     container.appendChild(status);

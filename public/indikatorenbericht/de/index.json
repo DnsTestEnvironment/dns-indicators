@@ -9,103 +9,103 @@
    "goal": 1,
    "title": "Keine Armut",
    "color": "#e5243b",
-   "icon": "assets/img/goals/dns/de/1.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_01_invertiert.png"
   },
   {
    "goal": 2,
    "title": "Kein Hunger",
    "color": "#dda63a",
-   "icon": "assets/img/goals/dns/de/2.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_02_invertiert.png"
   },
   {
    "goal": 3,
    "title": "Gesundheit und Wohlergehen",
    "color": "#4c9f38",
-   "icon": "assets/img/goals/dns/de/3.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_03_invertiert.png"
   },
   {
    "goal": 4,
    "title": "Hochwertige Bildung",
    "color": "#c5192d",
-   "icon": "assets/img/goals/dns/de/4.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_04_invertiert.png"
   },
   {
    "goal": 5,
    "title": "Geschlechtergleichheit",
    "color": "#ff3a21",
-   "icon": "assets/img/goals/dns/de/5.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_05_invertiert.png"
   },
   {
    "goal": 6,
    "title": "Sauberes Wasser und Sanitäreinrichtungen",
    "color": "#26bde2",
-   "icon": "assets/img/goals/dns/de/6.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_06_invertiert.png"
   },
   {
    "goal": 7,
    "title": "Bezahlbare und saubere Energie",
    "color": "#fcc30b",
-   "icon": "assets/img/goals/dns/de/7.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_07_invertiert.png"
   },
   {
    "goal": 8,
    "title": "Menschenwürdige Arbeit und Wirtschaftswachstum",
    "color": "#a21942",
-   "icon": "assets/img/goals/dns/de/8.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_08_invertiert.png"
   },
   {
    "goal": 9,
    "title": "Industrie, Innovation und Infrastruktur",
    "color": "#fd6925",
-   "icon": "assets/img/goals/dns/de/9.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_09_invertiert.png"
   },
   {
    "goal": 10,
    "title": "Weniger Ungleichheiten",
    "color": "#dd1367",
-   "icon": "assets/img/goals/dns/de/10.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_10_invertiert.png"
   },
   {
    "goal": 11,
    "title": "Nachhaltige Städte und Gemeinden",
    "color": "#fd9d24",
-   "icon": "assets/img/goals/dns/de/11.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_11_invertiert.png"
   },
   {
    "goal": 12,
    "title": "Nachhaltige/r Konsum und Produktion",
    "color": "#bf8b2e",
-   "icon": "assets/img/goals/dns/de/12.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_12_invertiert.png"
   },
   {
    "goal": 13,
    "title": "Maßnahmen zum Klimaschutz",
    "color": "#3f7e44",
-   "icon": "assets/img/goals/dns/de/13.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_13_invertiert.png"
   },
   {
    "goal": 14,
    "title": "Leben unter Wasser",
    "color": "#0a97d9",
-   "icon": "assets/img/goals/dns/de/14.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_14_invertiert.png"
   },
   {
    "goal": 15,
    "title": "Leben an Land",
    "color": "#56c02b",
-   "icon": "assets/img/goals/dns/de/15.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_15_invertiert.png"
   },
   {
    "goal": 16,
    "title": "Frieden, Gerechtigkeit und starke Institutionen",
    "color": "#00689d",
-   "icon": "assets/img/goals/dns/de/16.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_16_invertiert.png"
   },
   {
    "goal": 17,
    "title": "Partnerschaften zur Erreichung der Ziele",
    "color": "#19486a",
-   "icon": "assets/img/goals/dns/de/17.png"
+   "icon": "assets/img/goals/solo_invertiert/SDG_17_invertiert.png"
   }
  ],
  "indicators": [
@@ -116,6 +116,7 @@
    "name": "Materielle und soziale Deprivation sowie erhebliche materielle und soziale Deprivation",
    "section": "Armut",
    "postulate": "Armut begrenzen",
+   "available": true,
    "file": "1-1-ab.pdf",
    "pages": 4
   },
@@ -126,6 +127,7 @@
    "name": "Stickstoffüberschuss der Landwirtschaft",
    "section": "Landbewirtschaftung",
    "postulate": "In unseren Kulturlandschaften umweltverträglich produzieren",
+   "available": true,
    "file": "2-1-a.pdf",
    "pages": 3
   },
@@ -136,6 +138,7 @@
    "name": "Ökologischer Landbau",
    "section": "Landbewirtschaftung",
    "postulate": "In unseren Kulturlandschaften umweltverträglich produzieren",
+   "available": true,
    "file": "2-1-b.pdf",
    "pages": 3
   },
@@ -146,6 +149,7 @@
    "name": "Unterstützung guter Regierungsführung bei der Erreichung einer angemessenen Ernährung weltweit",
    "section": "Ernährungssicherung",
    "postulate": "Das Recht auf Nahrung weltweit verwirklichen",
+   "available": true,
    "file": "2-2.pdf",
    "pages": 3
   },
@@ -156,6 +160,7 @@
    "name": "Durch Prävention und Behandlung vermeidbare Sterblichkeit",
    "section": "Gesundheit und Ernährung",
    "postulate": "Länger gesund leben",
+   "available": true,
    "file": "3-1-a.pdf",
    "pages": 4
   },
@@ -166,6 +171,7 @@
    "name": "Raucherquote von Jugendlichen und Erwachsenen",
    "section": "Gesundheit und Ernährung",
    "postulate": "Länger gesund leben",
+   "available": true,
    "file": "3-1-cd.pdf",
    "pages": 3
   },
@@ -176,6 +182,7 @@
    "name": "Adipositasquote von Kindern und Jugendlichen",
    "section": "Gesundheit und Ernährung",
    "postulate": "Länger gesund leben",
+   "available": true,
    "file": "3-1-e.pdf",
    "pages": 3
   },
@@ -186,6 +193,7 @@
    "name": "Adipositasquote von Erwachsenen",
    "section": "Gesundheit und Ernährung",
    "postulate": "Länger gesund leben",
+   "available": true,
    "file": "3-1-f.pdf",
    "pages": 3
   },
@@ -196,6 +204,7 @@
    "name": "Emissionen von Luftschadstoffen",
    "section": "Luftbelastung",
    "postulate": "Gesunde Umwelt erhalten",
+   "available": true,
    "file": "3-2-a.pdf",
    "pages": 3
   },
@@ -206,6 +215,7 @@
    "name": "Anteil der Bevölkerung mit erhöhter PM₂,₅-Feinstaubexposition",
    "section": "Luftbelastung",
    "postulate": "Gesunde Umwelt erhalten",
+   "available": true,
    "file": "3-2-b.pdf",
    "pages": 3
   },
@@ -216,8 +226,7 @@
    "name": "Anteil der Länder, die Deutschland bei der Pandemieprävention, -vorsorge und -reaktion (PPR) unterstützt und die im Global Health Security Index (GHSI) Fortschritte gemacht haben, an der Anzahl der Länder, die Deutschland im Bereich PPR unterstützt",
    "section": "Globale Gesundheit",
    "postulate": "Globale Gesundheitsarchitektur stärken",
-   "file": "3-3.pdf",
-   "pages": 2
+   "available": false
   },
   {
    "id": "4-1-a",
@@ -226,6 +235,7 @@
    "name": "Frühe Schul- und Ausbildungsabgängerinnen und  -abgänger",
    "section": "Bildung",
    "postulate": "Bildung und Qualifikation kontinuierlich verbessern",
+   "available": true,
    "file": "4-1-a.pdf",
    "pages": 3
   },
@@ -236,6 +246,7 @@
    "name": "Akademisch Qualifizierte und beruflich Höherqualifizierte",
    "section": "Bildung",
    "postulate": "Bildung und Qualifikation kontinuierlich verbessern",
+   "available": true,
    "file": "4-1-b.pdf",
    "pages": 3
   },
@@ -246,6 +257,7 @@
    "name": "Schulen mit BNE-Label (Bildung für nachhaltige Entwicklung)",
    "section": "Bildung",
    "postulate": "Verankerung von Bildung für nachhaltige Entwicklung im Bildungssystem vorantreiben",
+   "available": true,
    "file": "4-1-c.pdf",
    "pages": 3
   },
@@ -256,6 +268,7 @@
    "name": "Ganztagsbetreuung für Kinder",
    "section": "Perspektiven für Familien",
    "postulate": "Vereinbarkeit von Familie und Beruf verbessern",
+   "available": true,
    "file": "4-2-ab.pdf",
    "pages": 3
   },
@@ -266,6 +279,7 @@
    "name": "Weiterbildungsbeteiligung",
    "section": "Soziale Lage und Bildung",
    "postulate": "Mobilität in den Bildungsbiografien fördern",
+   "available": true,
    "file": "4-3-a.pdf",
    "pages": 3
   },
@@ -276,6 +290,7 @@
    "name": "Anteil der 17- und 18-Jährigen mit (angestrebter) Studienberechtigung",
    "section": "Soziale Lage und Bildung",
    "postulate": "Mobilität in den Bildungsbiografien fördern",
+   "available": true,
    "file": "4-3-b.pdf",
    "pages": 4
   },
@@ -286,6 +301,7 @@
    "name": "Verdienstabstand zwischen Frauen und Männern",
    "section": "Gleichstellung",
    "postulate": "Gleichstellung und partnerschaftliche Aufgabenteilung fördern",
+   "available": true,
    "file": "5-1-a.pdf",
    "pages": 3
   },
@@ -296,6 +312,7 @@
    "name": "Frauen in Führungspositionen in der Wirtschaft sowie im öffentlichen Dienst des Bundes",
    "section": "Gleichstellung",
    "postulate": "Gleichstellung und partnerschaftliche Aufgabenteilung fördern",
+   "available": true,
    "file": "5-1-bc.pdf",
    "pages": 5
   },
@@ -306,6 +323,7 @@
    "name": "Väterbeteiligung beim Elterngeld",
    "section": "Gleichstellung",
    "postulate": "Gleichstellung und partnerschaftliche Aufgabenteilung fördern",
+   "available": true,
    "file": "5-1-d.pdf",
    "pages": 4
   },
@@ -316,6 +334,7 @@
    "name": "Durchschnittliche wöchentliche Erwerbsarbeitszeit bezogen auf alle Mütter und Väter",
    "section": "Gleichstellung",
    "postulate": "Gleichstellung und partnerschaftliche Aufgabenteilung fördern",
+   "available": true,
    "file": "5-1-e.pdf",
    "pages": 4
   },
@@ -326,6 +345,7 @@
    "name": "Berufliche Qualifizierung von Frauen und Mädchen durch deutsche entwicklungspolitische Zusammenarbeit",
    "section": "Gleichstellung",
    "postulate": "Wirtschaftliche Teilhabe von Frauen global stärken",
+   "available": true,
    "file": "5-1-f.pdf",
    "pages": 3
   },
@@ -336,6 +356,7 @@
    "name": "Anteil der Geschlechtergleichstellung berücksichtigenden Projektmittel in der deutschen Entwicklungszusammenarbeit",
    "section": "Gleichstellung",
    "postulate": "Gleichstellung erreichen und alle Frauen und Mädchen zur Selbstbestimmung befähigen",
+   "available": true,
    "file": "5-1-g.pdf",
    "pages": 3
   },
@@ -346,6 +367,7 @@
    "name": "Phosphor in Fließgewässern",
    "section": "Gewässerqualität",
    "postulate": "Minderung der stofflichen Belastung von Gewässern",
+   "available": true,
    "file": "6-1-a.pdf",
    "pages": 3
   },
@@ -356,6 +378,7 @@
    "name": "Nitrat im Grundwasser",
    "section": "Gewässerqualität",
    "postulate": "Minderung der stofflichen Belastung von Gewässern",
+   "available": true,
    "file": "6-1-b.pdf",
    "pages": 3
   },
@@ -366,6 +389,7 @@
    "name": "Entwicklungszusammenarbeit für Trinkwasser- und Sanitärversorgung",
    "section": "Entwicklungszusammenarbeit für Trinkwasser- und Sanitärversorgung",
    "postulate": "Besserer Zugang zu Trinkwasser- und Sanitärversorgung weltweit, höhere (sichere) Qualität",
+   "available": true,
    "file": "6-2-ab.pdf",
    "pages": 3
   },
@@ -376,6 +400,7 @@
    "name": "Endenergieproduktivität und Primärenergieverbrauch",
    "section": "Ressourcenschonung",
    "postulate": "Ressourcen sparsam und effizient nutzen",
+   "available": true,
    "file": "7-1-ab.pdf",
    "pages": 4
   },
@@ -386,6 +411,7 @@
    "name": "Anteil erneuerbarer Energien am Bruttoendenergieverbrauch",
    "section": "Erneuerbare Energien",
    "postulate": "Zukunftsfähige Energieversorgung ausbauen",
+   "available": true,
    "file": "7-2-a.pdf",
    "pages": 3
   },
@@ -396,6 +422,7 @@
    "name": "Anteil des Stroms aus erneuerbaren Energiequellen am Bruttostromverbrauch",
    "section": "Erneuerbare Energien",
    "postulate": "Zukunftsfähige Energieversorgung ausbauen",
+   "available": true,
    "file": "7-2-b.pdf",
    "pages": 3
   },
@@ -406,6 +433,7 @@
    "name": "Gesamtrohstoffproduktivität",
    "section": "Ressourcenschonung",
    "postulate": "Ressourcen sparsam und effizient nutzen",
+   "available": true,
    "file": "8-1.pdf",
    "pages": 3
   },
@@ -416,6 +444,7 @@
    "name": "Staatsdefizit und strukturelles Defizit",
    "section": "Staatsverschuldung",
    "postulate": "Staatsfinanzen konsolidieren – Generationengerechtigkeit schaffen",
+   "available": true,
    "file": "8-2-ab.pdf",
    "pages": 4
   },
@@ -426,6 +455,7 @@
    "name": "Schuldenstand",
    "section": "Staatsverschuldung",
    "postulate": "Staatsfinanzen konsolidieren – Generationengerechtigkeit schaffen",
+   "available": true,
    "file": "8-2-c.pdf",
    "pages": 3
   },
@@ -436,6 +466,7 @@
    "name": "Verhältnis der Bruttoanlageinvestitionen zum Bruttoinlandsprodukt (Investitionsquote)",
    "section": "Wirtschaftliche Zukunftsvorsorge",
    "postulate": "Gute Investitionsbedingungen schaffen – Wohlstand dauerhaft erhalten",
+   "available": true,
    "file": "8-3.pdf",
    "pages": 3
   },
@@ -446,6 +477,7 @@
    "name": "Bruttoinlandsprodukt je Einwohnerin und Einwohner",
    "section": "Wirtschaftliche Leistungsfähigkeit",
    "postulate": "Wirtschaftsleistung umwelt- und sozialverträglich steigern",
+   "available": true,
    "file": "8-4.pdf",
    "pages": 3
   },
@@ -456,6 +488,7 @@
    "name": "Erwerbstätigenquote",
    "section": "Beschäftigung",
    "postulate": "Beschäftigungsniveau steigern",
+   "available": true,
    "file": "8-5-ab.pdf",
    "pages": 3
   },
@@ -466,6 +499,7 @@
    "name": "Tarifgebundene Beschäftigungsverhältnisse",
    "section": "Beschäftigung",
    "postulate": "Soziale Gerechtigkeit steigern, gerechte und gute Löhne stärken",
+   "available": true,
    "file": "8-5-c.pdf",
    "pages": 3
   },
@@ -476,6 +510,7 @@
    "name": "Freiwillige Nachhaltigkeitsberichterstattung von Unternehmen nach dem Deutschen Nachhaltigkeitskodex (DNK)",
    "section": "Nachhaltige und transparente Unternehmenspraktiken",
    "postulate": "Global verantwortungsvoll und transparent wirtschaften",
+   "available": true,
    "file": "8-6.pdf",
    "pages": 3
   },
@@ -486,6 +521,7 @@
    "name": "Private und öffentliche Ausgaben für Forschung und Entwicklung",
    "section": "Innovation",
    "postulate": "Zukunft mit neuen Lösungen nachhaltig gestalten",
+   "available": true,
    "file": "9-1-a.pdf",
    "pages": 3
   },
@@ -496,6 +532,7 @@
    "name": "Breitbandausbau - Anteil der Haushalte mit Zugang zu Gigabit-Breitbandversorgung",
    "section": "Innovation",
    "postulate": "Zukunft mit neuen Lösungen nachhaltig gestalten",
+   "available": true,
    "file": "9-1-b.pdf",
    "pages": 3
   },
@@ -506,6 +543,7 @@
    "name": "Ausländische Schulabsolvierende",
    "section": "Gleiche Bildungschancen",
    "postulate": "Schulische Bildungserfolge von Ausländerinnen und Ausländern in Deutschland verbessern",
+   "available": true,
    "file": "10-1.pdf",
    "pages": 4
   },
@@ -516,6 +554,7 @@
    "name": "Gini-Koeffizient des Einkommens nach Sozialtransfers",
    "section": "Verteilungsgerechtigkeit",
    "postulate": "Zu große Ungleichheit innerhalb Deutschlands verhindern",
+   "available": true,
    "file": "10-2.pdf",
    "pages": 4
   },
@@ -526,6 +565,7 @@
    "name": "Anstieg der Siedlungs- und Verkehrsfläche",
    "section": "Flächeninanspruchnahme",
    "postulate": "Flächen nachhaltig nutzen",
+   "available": true,
    "file": "11-1-a.pdf",
    "pages": 3
   },
@@ -536,6 +576,7 @@
    "name": "Siedlungsdichte",
    "section": "Flächeninanspruchnahme",
    "postulate": "Flächen nachhaltig nutzen",
+   "available": true,
    "file": "11-1-c.pdf",
    "pages": 3
   },
@@ -546,6 +587,7 @@
    "name": "Endenergieverbrauch im Güterverkehr",
    "section": "Mobilität",
    "postulate": "Mobilität sichern – Umwelt schonen",
+   "available": true,
    "file": "11-2-a.pdf",
    "pages": 3
   },
@@ -556,6 +598,7 @@
    "name": "Endenergieverbrauch im Personenverkehr",
    "section": "Mobilität",
    "postulate": "Mobilität sichern – Umwelt schonen",
+   "available": true,
    "file": "11-2-b.pdf",
    "pages": 3
   },
@@ -566,6 +609,7 @@
    "name": "Erreichbarkeit von Mittel- und Oberzentren mit öffentlichen Verkehrsmitteln",
    "section": "Mobilität",
    "postulate": "Mobilität sichern – Umwelt schonen",
+   "available": true,
    "file": "11-2-c.pdf",
    "pages": 3
   },
@@ -576,6 +620,7 @@
    "name": "Anteil der Personen mit hohen Wohnkosten",
    "section": "Wohnen",
    "postulate": "Bezahlbarer Wohnraum für alle",
+   "available": true,
    "file": "11-3-a.pdf",
    "pages": 3
   },
@@ -586,6 +631,7 @@
    "name": "Erreichbarkeit von für die Erholung geeigneten Grünflächen in Städten",
    "section": "Wohnen",
    "postulate": "Lebensqualität, Gesundheit und Wohlbefinden im urbanen Raum erhalten und steigern",
+   "available": true,
    "file": "11-3-b.pdf",
    "pages": 2
   },
@@ -596,6 +642,7 @@
    "name": "Marktanteil von Produkten mit staatlichen Nachhaltigkeitssiegeln",
    "section": "Nachhaltiger Konsum",
    "postulate": "Konsum umwelt- und sozialverträglich gestalten",
+   "available": true,
    "file": "12-1-a.pdf",
    "pages": 4
   },
@@ -606,6 +653,7 @@
    "name": "Globale Umweltinanspruchnahme durch den Konsum privater Haushalte",
    "section": "Nachhaltiger Konsum",
    "postulate": "Konsum umwelt- und sozialverträglich gestalten",
+   "available": true,
    "file": "12-1-b.pdf",
    "pages": 5
   },
@@ -616,6 +664,7 @@
    "name": "Umweltmanagementsystem (EMAS)",
    "section": "Nachhaltige Produktion",
    "postulate": "Anteil nachhaltiger Produktion stetig erhöhen",
+   "available": true,
    "file": "12-2-a.pdf",
    "pages": 4
   },
@@ -626,6 +675,7 @@
    "name": "Nachhaltigkeitszertifizierte Kultur- und Medieneinrichtungen",
    "section": "Nachhaltige Produktion",
    "postulate": "Werte und Produktionsmuster reflektieren",
+   "available": true,
    "file": "12-2-b.pdf",
    "pages": 4
   },
@@ -636,6 +686,7 @@
    "name": "Nachhaltige Beschaffung",
    "section": "Nachhaltige Beschaffung",
    "postulate": "Vorbildwirkung der öffentlichen Hand für nachhaltige öffentliche Beschaffung verwirklichen",
+   "available": true,
    "file": "12-3-abc.pdf",
    "pages": 8
   },
@@ -646,6 +697,7 @@
    "name": "Verbraucherverschuldung",
    "section": "Verbraucherverschuldung",
    "postulate": "Verschuldung von Verbraucherinnen und Verbrauchern – Überlastung vermeiden",
+   "available": true,
    "file": "12-4.pdf",
    "pages": 3
   },
@@ -656,6 +708,7 @@
    "name": "Treibhausgasemissionen",
    "section": "Klimaschutz",
    "postulate": "Treibhausgase reduzieren",
+   "available": true,
    "file": "13-1-a.pdf",
    "pages": 3
   },
@@ -666,6 +719,7 @@
    "name": "Internationale Klimafinanzierung zur Reduktion von Treibhausgasen und zur Anpassung an den Klimawandel",
    "section": "Klimaschutz",
    "postulate": "Beitrag zur internationalen Klimafinanzierung leisten",
+   "available": true,
    "file": "13-1-b.pdf",
    "pages": 3
   },
@@ -676,6 +730,7 @@
    "name": "Nährstoffeinträge in Küsten- und Meeresgewässer - Stickstoffeintrag über die Zuflüsse in die Ost- und Nordsee",
    "section": "Meere schützen",
    "postulate": "Meere und Meeresressourcen schützen und nachhaltig nutzen",
+   "available": true,
    "file": "14-1-a.pdf",
    "pages": 4
   },
@@ -686,6 +741,7 @@
    "name": "Anteil der nachhaltig befischten Fischbestände in Nord- und Ostsee",
    "section": "Meere schützen",
    "postulate": "Meere und Meeresressourcen schützen und nachhaltig nutzen",
+   "available": true,
    "file": "14-1-b.pdf",
    "pages": 3
   },
@@ -696,6 +752,7 @@
    "name": "Artenvielfalt und Landschaftsqualität",
    "section": "Artenvielfalt",
    "postulate": "Arten erhalten – Lebensräume schützen",
+   "available": true,
    "file": "15-1.pdf",
    "pages": 3
   },
@@ -706,6 +763,7 @@
    "name": "Eutrophierung der Ökosysteme",
    "section": "Ökosysteme",
    "postulate": "Ökosysteme schützen, Ökosystemleistungen erhalten und Lebensräume bewahren",
+   "available": true,
    "file": "15-2.pdf",
    "pages": 3
   },
@@ -716,6 +774,7 @@
    "name": "Bodenversiegelungsgrad",
    "section": "Bodendegradation",
    "postulate": "Böden und deren Ökosystemleistungen erhalten",
+   "available": true,
    "file": "15-3.pdf",
    "pages": 3
   },
@@ -726,6 +785,7 @@
    "name": "Bilaterale Beiträge der deutschen internationalen Kooperation zum Schutz, nachhaltiger Nutzung und Wiederherstellung von Land (inkl. Wald)",
    "section": "Nachhaltige Landnutzung",
    "postulate": "Landökosysteme schützen, wiederherstellen und ihre nachhaltige Nutzung fördern",
+   "available": true,
    "file": "15-4.pdf",
    "pages": 5
   },
@@ -736,6 +796,7 @@
    "name": "Von der Bundeswehr ausgebildetes Personal zur Stärkung der Kleinwaffenkontrolle und Munitionssicherheit",
    "section": "Frieden und Sicherheit",
    "postulate": "Praktische Maßnahmen zur Bekämpfung der Proliferation, insbesondere von Kleinwaffen, ergreifen",
+   "available": true,
    "file": "16-2.pdf",
    "pages": 3
   },
@@ -746,6 +807,7 @@
    "name": "Corruption Perceptions Index in Deutschland sowie in den Partnerländern der deutschen Entwicklungszusammenarbeit",
    "section": "Gute Regierungsführung",
    "postulate": "Korruption bekämpfen",
+   "available": true,
    "file": "16-3-ab.pdf",
    "pages": 3
   },
@@ -756,6 +818,7 @@
    "name": "Financial Action Task Force (FATF) rating effectiveness",
    "section": "Finanzkriminalität",
    "postulate": "Negative Auswirkungen auf die politische Ordnung, den Rechtsstaat, die Wirtschaft und die Gesellschaft verhindern",
+   "available": true,
    "file": "16-4.pdf",
    "pages": 3
   },
@@ -766,6 +829,7 @@
    "name": "Anteil öffentlicher Entwicklungsausgaben am Bruttonationaleinkommen",
    "section": "Entwicklungszusammenarbeit",
    "postulate": "Nachhaltige Entwicklung unterstützen",
+   "available": true,
    "file": "17-1.pdf",
    "pages": 4
   },
@@ -776,6 +840,7 @@
    "name": "Studierende und Forschende aus Entwicklungsländern sowie aus am wenigsten entwickelten Ländern",
    "section": "Wissenstransfer insbesondere im technischen Bereich",
    "postulate": "Wissen international vermitteln",
+   "available": true,
    "file": "17-2.pdf",
    "pages": 3
   },
@@ -786,8 +851,29 @@
    "name": "Einfuhren aus am wenigsten entwickelten Ländern",
    "section": "Märkte öffnen",
    "postulate": "Handelschancen der Entwicklungsländer verbessern",
+   "available": true,
    "file": "17-3.pdf",
    "pages": 3
+  }
+ ],
+ "front": [
+  {
+   "id": "impressum",
+   "title": "Impressum",
+   "file": "impressum.pdf",
+   "pages": 1,
+   "toc": false,
+   "page_number": false,
+   "order": 1
+  },
+  {
+   "id": "hinweise",
+   "title": "Hinweise für Leserinnen und Leser",
+   "file": "hinweise.pdf",
+   "pages": 2,
+   "toc": true,
+   "page_number": true,
+   "order": 2
   }
  ]
 }

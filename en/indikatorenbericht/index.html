@@ -143,7 +143,7 @@ var translations = {
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
         <link rel="stylesheet" href="https://cdn.datatables.net/fixedcolumns/3.2.3/css/fixedColumns.dataTables.min.css" crossorigin="">
-        <link rel="stylesheet" href="/dns-indicators/assets/css/style.css?v=20261221092406">
+        <link rel="stylesheet" href="/dns-indicators/assets/css/style.css?v=20261221093212">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -338,10 +338,13 @@ data-event-label="high"
 
 <style>
   .ir-toolbar { position: sticky; top: 0; z-index: 5; background: #fff; display: flex; flex-wrap: wrap;
-                gap: .5rem; align-items: center; padding: .75rem 0; border-bottom: 1px solid #ddd; }
+                gap: .5rem; align-items: center; padding: .75rem 0; }
+  .ir-all { display: flex; align-items: center; gap: .5rem; margin: 0; font-weight: 700; cursor: pointer; }
+  .ir-all input { width: 1.1rem; height: 1.1rem; }
   .ir-count { margin-left: auto; margin-right: .5rem; color: #555; }
-  .ir-status { min-height: 1.5em; margin: .5rem 0; font-weight: 600; }
-  .ir-goal { border: 0; border-top: 3px solid var(--goal); margin: 1.5rem 0 0; padding: .5rem 0 0; }
+  .ir-status { margin: 0; font-weight: 600; }
+  .ir-status:empty { display: none; }
+  .ir-goal { border: 0; border-top: 3px solid var(--goal); margin: 1rem 0 0; padding: .5rem 0 0; }
   .ir-goal legend { display: flex; align-items: center; gap: .6rem; width: auto; border: 0; margin: 0;
                     font-size: 1.15rem; font-weight: 700; color: var(--goal); }
   .ir-goal legend label { margin: 0; cursor: pointer; }
@@ -352,6 +355,7 @@ data-event-label="high"
   .ir-item label { font-weight: 400; margin: 0; cursor: pointer; }
   .ir-code { display: inline-block; min-width: 5.5em; font-weight: 700; }
   .ir-goal input[type=checkbox] { width: 1.1rem; height: 1.1rem; flex: 0 0 auto; }
+  .ir-disabled, .ir-disabled label { color: #999; cursor: not-allowed; }
 </style>
 
 <script src="/dns-indicators/assets/js/vendor/pdf-lib.min.js"></script>
@@ -361,7 +365,7 @@ data-event-label="high"
   document.addEventListener('DOMContentLoaded', function () {
     var texts = {
       de: {
-        selectAll: 'Alle auswählen', selectNone: 'Auswahl aufheben', build: 'Bericht als PDF erstellen',
+        selectAll: 'Alle auswählen', notAvailable: 'Für diesen Indikator ist kein Indikatorenblatt verfügbar.', build: 'Bericht als PDF erstellen',
         count: '{n} Indikatoren ausgewählt', working: 'Der Bericht wird erstellt …',
         progress: 'Der Bericht wird erstellt … ({d} von {t})', done: 'Der Bericht wurde heruntergeladen.',
         error: 'Beim Erstellen des Berichts ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.',
@@ -369,7 +373,7 @@ data-event-label="high"
         filename: 'Indikatorenbericht_{year}.pdf'
       },
       en: {
-        selectAll: 'Select all', selectNone: 'Clear selection', build: 'Create report as PDF',
+        selectAll: 'Select all', notAvailable: 'No indicator sheet is available for this indicator.', build: 'Create report as PDF',
         count: '{n} indicators selected', working: 'Creating the report …',
         progress: 'Creating the report … ({d} of {t})', done: 'The report has been downloaded.',
         error: 'An error occurred while creating the report. Please try again.',
@@ -454,12 +458,12 @@ data-event-label="high"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/dns-indicators/assets/js/sdg.js?v=20261221092406'></script>
+<script src='/dns-indicators/assets/js/sdg.js?v=20261221093212'></script>
 
 
     
     
-    <script src="/dns-indicators/assets/js/custom.js?v=20261221092406"></script><script>
+    <script src="/dns-indicators/assets/js/custom.js?v=20261221093212"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
