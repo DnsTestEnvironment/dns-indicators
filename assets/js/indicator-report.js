@@ -84,13 +84,13 @@
     if (tocPages[0].length) y -= 6;
     selected.forEach(function (ind) {
       var lines = wrap(ind.name, regular, size, textWidth);
-      var need = lines.length * lead + 4 + (ind.goal !== lastGoal ? 28 : 0);
+      var need = lines.length * lead + 4 + (ind.goal !== lastGoal ? 34 : 0);
       if (y - need < bottom) { tocPages.push([]); y = top; }
       var page = tocPages[tocPages.length - 1];
       if (ind.goal !== lastGoal) {
         y -= 14;
         page.push({ type: 'goal', y: y, goal: ind.goal });
-        y -= 14;
+        y -= 20;
         lastGoal = ind.goal;
       }
       page.push({ type: 'ind', y: y, ind: ind, lines: lines });
