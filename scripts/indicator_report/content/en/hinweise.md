@@ -29,17 +29,17 @@ Each indicator is presented in a uniform format on an indicator sheet:
 ## The weather symbols
 
 <div class="weather-legend">
-<div><img src="public/Wettersymbole/Sonne.png" alt="Sun"><p>If the development continues, the target would be met or missed by less than 5% of the difference between the target value and the current value.</p></div>
-<div><img src="public/Wettersymbole/Leicht bewölkt.png" alt="Sun behind clouds"><p>If the development continues, the target would be missed by at least 5% but at most 20% of the difference between the target value and the current value.</p></div>
-<div><img src="public/Wettersymbole/Wolke.png" alt="Cloud"><p>The indicator is moving in the desired direction, but if the development continues, the target would be missed by more than 20% of the difference between the target value and the current value.</p></div>
-<div><img src="public/Wettersymbole/Blitz.png" alt="Thunderstorm"><p>The indicator is not moving in the desired direction: the distance to the target remains consistently large or is increasing.</p></div>
+<div><img src="public/Wettersymbole/svg/Sonne.svg" alt="Sun"><p>If the development continues, the target would be met or missed by less than 5% of the difference between the target value and the current value.</p></div>
+<div><img src="public/Wettersymbole/svg/Leicht bewölkt.svg" alt="Sun behind clouds"><p>If the development continues, the target would be missed by at least 5% but at most 20% of the difference between the target value and the current value.</p></div>
+<div><img src="public/Wettersymbole/svg/Wolke.svg" alt="Cloud"><p>The indicator is moving in the desired direction, but if the development continues, the target would be missed by more than 20% of the difference between the target value and the current value.</p></div>
+<div><img src="public/Wettersymbole/svg/Blitz.svg" alt="Thunderstorm"><p>The indicator is not moving in the desired direction: the distance to the target remains consistently large or is increasing.</p></div>
 </div>
 
 Targets that apply every year (for example "keep below the EU average") follow adjusted rules, which are described in the *Assessment* section of the respective indicator. The weather symbols do not replace the explanatory texts.
 
 ## Data status
 
-The indicator sheets reflect the status of July 2025. More recent data may already be published at [www.dns-indikatoren.de/en](https://www.dns-indikatoren.de/en/); the date of the last update is shown there for each indicator.
+The indicator sheets reflect the status of [enter date]. More recent data may already be published at [www.dns-indikatoren.de/en](https://www.dns-indikatoren.de/en/); the date of the last update is shown there for each indicator.
 
 ## Methodological notes
 

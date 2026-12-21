@@ -185,6 +185,9 @@ def weather(d, site):
         prefix = strip_tags(seg.split("<a", 1)[0]).strip()
         t = re.search(r'title="([^"]*)"', seg)
         path = site / "public" / "Wettersymbole" / fname
+        svg = site / "public" / "Wettersymbole" / "svg" / (Path(fname).stem + ".svg")
+        if svg.exists():  # scharfe Vektorfassung bevorzugen
+            path = svg
         if fname not in WEATHER_FILES or not path.exists():
             print(f"  ! unbekanntes Wettersymbol {fname}", file=sys.stderr)
             continue

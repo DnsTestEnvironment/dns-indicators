@@ -30,10 +30,10 @@ Jeder Indikator wird in einem einheitlichen Format auf einem Indikatorenblatt da
 ## Die Wettersymbole
 
 <div class="weather-legend">
-<div><img src="public/Wettersymbole/Sonne.png" alt="Sonne"><p>Bei Fortsetzung der bisherigen Entwicklung würde das Ziel erreicht oder um weniger als 5&nbsp;% der Differenz zwischen Zielwert und aktuellem Wert verfehlt.</p></div>
-<div><img src="public/Wettersymbole/Leicht bewölkt.png" alt="Leicht bewölkt"><p>Bei Fortsetzung der bisherigen Entwicklung würde das Ziel um mindestens 5&nbsp;%, aber höchstens 20&nbsp;% der Differenz zwischen Zielwert und aktuellem Wert verfehlt.</p></div>
-<div><img src="public/Wettersymbole/Wolke.png" alt="Wolke"><p>Der Indikator entwickelt sich zwar in die gewünschte Richtung, bei Fortsetzung der Entwicklung würde das Ziel aber um mehr als 20&nbsp;% der Differenz zwischen Zielwert und aktuellem Wert verfehlt.</p></div>
-<div><img src="public/Wettersymbole/Blitz.png" alt="Blitz"><p>Der Indikator entwickelt sich nicht in die gewünschte Richtung: Der Abstand zum Ziel bleibt konstant hoch oder vergrößert sich.</p></div>
+<div><img src="public/Wettersymbole/svg/Sonne.svg" alt="Sonne"><p>Bei Fortsetzung der bisherigen Entwicklung würde das Ziel erreicht oder um weniger als 5&nbsp;% der Differenz zwischen Zielwert und aktuellem Wert verfehlt.</p></div>
+<div><img src="public/Wettersymbole/svg/Leicht bewölkt.svg" alt="Leicht bewölkt"><p>Bei Fortsetzung der bisherigen Entwicklung würde das Ziel um mindestens 5&nbsp;%, aber höchstens 20&nbsp;% der Differenz zwischen Zielwert und aktuellem Wert verfehlt.</p></div>
+<div><img src="public/Wettersymbole/svg/Wolke.svg" alt="Wolke"><p>Der Indikator entwickelt sich zwar in die gewünschte Richtung, bei Fortsetzung der Entwicklung würde das Ziel aber um mehr als 20&nbsp;% der Differenz zwischen Zielwert und aktuellem Wert verfehlt.</p></div>
+<div><img src="public/Wettersymbole/svg/Blitz.svg" alt="Blitz"><p>Der Indikator entwickelt sich nicht in die gewünschte Richtung: Der Abstand zum Ziel bleibt konstant hoch oder vergrößert sich.</p></div>
 </div>
 
 Für Ziele, die jedes Jahr gelten (zum Beispiel „unter dem EU-Durchschnitt halten“), gelten angepasste Regeln; sie sind im Abschnitt *Bewertung* des jeweiligen Indikators beschrieben. Die Wettersymbole ersetzen die erläuternden Texte nicht.
