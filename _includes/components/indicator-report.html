@@ -1,0 +1,11 @@
+{% comment %}
+ Auswahlseite für den Indikatorenbericht. Eingebunden von _pages/indikatorenbericht.html und _pages/en/indikatorenbericht.html.
+ Parameter: include.lang ("de" oder "en")
+{% endcomment %}
+{% if include.lang == "en" %}
+  {% assign t_intro = "Create your own indicator report: select the indicators you want and download them as one PDF with cover page and table of contents." %}
+{% else %}
+  {% assign t_intro = "Erstellen Sie Ihren eigenen Indikatorenbericht: Wählen Sie die gewünschten Indikatoren aus und laden Sie sie als ein PDF mit Deckblatt und Inhaltsverzeichnis herunter." %}
+{% endif %}
+
+{{ t_intro }}

@@ -226,6 +226,8 @@ menu:
       translation_key: menu.1_help_2_guidance
     - path: /help/faq/
       translation_key: menu.1_help_2_faq
+  - path: /indikatorenbericht/
+    translation_key: Indikatorenbericht
 metadata_edit_url: metadata
 metadata_tabs:
   - scope: national

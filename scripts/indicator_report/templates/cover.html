@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<title>{{ title }} – {{ subtitle }}</title>
+<style>
+{{ css }}
+@page cover { size: A4; margin: 0; }
+.cover { page: cover; position: relative; width: 210mm; height: 297mm; overflow: hidden; }
+.logo-destatis { position: absolute; top: 9mm; right: 17mm; height: 13mm; }
+.top-rule { position: absolute; top: 25mm; left: 15mm; right: 17mm; border-top: 0.8pt solid #333; }
+.title { position: absolute; top: 40mm; left: 15mm; right: 15mm; margin: 0;
+         font-family: "Fira Sans Condensed"; font-weight: 600; font-size: 46pt; line-height: 1.02;
+         color: #707173; text-transform: uppercase; letter-spacing: 0.3pt; hyphens: manual; }
+.subtitle { position: absolute; top: 95mm; left: 15mm; margin: 0; font-weight: 600; font-size: 19pt; color: #3a8fd0; }
+.grid { position: absolute; top: 112mm; left: 15mm; width: 165mm;
+        display: grid; grid-template-columns: repeat(5, 29mm); gap: 5mm; }
+.grid img, .grid .tile { width: 29mm; height: 29mm; display: block; box-sizing: border-box;
+                         border: 0.5pt solid #d6d6d6; background: #fff; }
+.grid .tile { display: flex; align-items: center; justify-content: center; padding: 2mm; }
+.grid .tile img { border: 0; width: 100%; height: auto; }
+.claim { position: absolute; bottom: 14mm; left: 15mm; font-size: 18pt; font-weight: 400; color: #000; }
+.logo-dns { position: absolute; bottom: 12mm; right: 17mm; height: 13mm; }
+</style>
+</head>
+<body>
+<div class="cover">
+  <img class="logo-destatis" src="{{ destatis_logo }}" alt="Statistisches Bundesamt">
+  <div class="top-rule"></div>
+  <h1 class="title">{{ title }}</h1>
+  <p class="subtitle">{{ subtitle }}</p>
+  <div class="grid">
+    {% for icon in icons %}<img src="{{ icon }}" alt="">{% endfor %}
+    {% if sdg_tile %}<div class="tile"><img src="{{ sdg_tile }}" alt=""></div>{% endif %}
+  </div>
+  <div class="claim">{{ cfg.cover_claim }}</div>
+  {% if dns_logo %}<img class="logo-dns" src="{{ dns_logo }}" alt="">{% endif %}
+</div>
+</body>
+</html>

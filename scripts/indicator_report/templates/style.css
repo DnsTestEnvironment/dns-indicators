@@ -1,0 +1,59 @@
+/* Indikatorenblatt – Layout nach Vorlage "Nachhaltige Entwicklung" (Destatis) */
+@font-face { font-family: "Fira Sans"; font-weight: 400; font-style: normal; src: url("FONTDIR/FiraSans-Regular.ttf"); }
+@font-face { font-family: "Fira Sans"; font-weight: 400; font-style: italic; src: url("FONTDIR/FiraSans-Italic.ttf"); }
+@font-face { font-family: "Fira Sans"; font-weight: 600; font-style: normal; src: url("FONTDIR/FiraSans-SemiBold.ttf"); }
+@font-face { font-family: "Fira Sans"; font-weight: 700; font-style: normal; src: url("FONTDIR/FiraSans-Bold.ttf"); }
+@font-face { font-family: "Fira Sans"; font-weight: 700; font-style: italic; src: url("FONTDIR/FiraSans-BoldItalic.ttf"); }
+@font-face { font-family: "Fira Sans Condensed"; font-weight: 600; src: url("FONTDIR/FiraSansCondensed-600.ttf"); }
+@font-face { font-family: "Fira Sans Condensed"; font-weight: 700; src: url("FONTDIR/FiraSansCondensed-700.ttf"); }
+
+/* Maße: A4, Satzspiegel 160 mm. Seitenzahl wird im Browser rechts unten
+   auf derselben Grundlinie wie die Fußzeile eingesetzt (indicator-report.js). */
+@page sheet {
+  size: A4;
+  margin: 36mm 25mm 26mm 25mm;
+  @top-left { content: element(header); vertical-align: bottom; width: 160mm; padding-bottom: 8mm; }
+  @bottom-left {
+    vertical-align: top; padding-top: 4.5mm; width: 120mm;
+    font-family: "Fira Sans"; font-size: 10.5pt; color: #000;
+  }
+}
+
+html { font-family: "Fira Sans", sans-serif; font-size: 11.5pt; line-height: 1.38; color: #000;
+       hyphens: auto; -weasy-hyphens: auto; }
+body { margin: 0; }
+.sheet { page: sheet; }
+
+/* Kopfzeile */
+.header { position: running(header); width: 160mm; }
+.header-inner { display: flex; align-items: flex-end; justify-content: space-between;
+                padding-bottom: 1.6mm; border-bottom: 0.6pt solid var(--goal); }
+.header-title { font-weight: 700; font-size: 13.5pt; letter-spacing: 0.1pt; padding-left: 1mm; line-height: 1; }
+.header-icon { height: 10mm; }
+
+/* Titelbereich */
+.section-line { margin: 0 0 4mm; font-size: 11.5pt; }
+h1 { display: flex; margin: 0 0 7mm; color: var(--goal); font-size: 18.5pt; line-height: 1.2; font-weight: 700;
+     hyphens: manual; }
+h1 .code { flex: 0 0 auto; min-width: 22mm; padding-right: 4mm; white-space: nowrap; }
+h1 .name { flex: 1; }
+
+.graphic { width: 100%; margin: 0 0 1.5mm; display: block; }
+.meta { font-size: 8.5pt; line-height: 1.3; margin: 0 0 1.5mm; }
+.meta .label { text-decoration: underline; display: block; }
+.figure-block { break-inside: avoid; margin-bottom: 5mm; }
+
+h2 { font-size: 11.5pt; font-weight: 700; margin: 4.5mm 0 0; break-after: avoid; }
+h3 { color: var(--goal); font-size: 13pt; font-weight: 700; margin: 6mm 0 3mm; line-height: 1.2;
+     break-after: avoid; hyphens: manual; }
+p { margin: 0 0 3.5mm; orphans: 2; widows: 2; }
+h2 + p, h2 + .lines { margin-top: 0; }
+.lines p { margin: 0; }
+.lines { margin-bottom: 3.5mm; }
+a { color: inherit; text-decoration: none; }
+
+.note-label { text-decoration: underline; margin: 0; }
+.weather { margin-top: 4mm; break-inside: avoid; }
+.weather-row { display: flex; align-items: center; margin-bottom: 1mm; }
+.weather-row .prefix { width: 12mm; font-size: 10pt; }
+.weather-row img { height: 12mm; }

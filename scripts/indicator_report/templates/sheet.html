@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<title>{{ display }} {{ name }}</title>
+<style>{{ css }}
+@page sheet { @bottom-left { content: "{{ footer }}"; } }</style>
+</head>
+<body style="--goal: {{ color }}">
+<div class="sheet">
+  <div class="header"><div class="header-inner">
+    <span class="header-title">{{ goal }} {{ goal_title }}</span>
+    <img class="header-icon" src="{{ pictogram }}" alt="">
+  </div></div>
+
+  <p class="section-line">{{ section }} – <i>{{ postulate }}</i></p>
+  <h1><span class="code">{{ display }}</span><span class="name">{{ name }}</span></h1>
+
+  {% if graphic %}
+  <div class="figure-block">
+    <img class="graphic" src="{{ graphic }}" alt="">
+    {% if notes %}<p class="meta"><span class="label">{{ L.notes }}</span>{{ notes }}</p>{% endif %}
+    {% if sources %}<p class="meta"><span class="label">{{ L.sources }}</span>{{ sources }}</p>{% endif %}
+  </div>
+  {% endif %}
+
+  {% if definition %}<h2>{{ L.definition }}</h2>{% for p in definition %}<p>{{ p }}</p>{% endfor %}{% endif %}
+  {% if intention %}<h2>{{ L.intention }}</h2>{% for p in intention %}<p>{{ p }}</p>{% endfor %}{% endif %}
+  {% if targets %}<h2>{{ L.targets }}</h2><div class="lines">{% for p in targets %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
+
+  {% if content %}
+  <h2>{{ L.content }}</h2>
+  {% for b in content %}
+    {% if b.type == "p" %}<p>{{ b.html }}</p>
+    {% elif b.type == "subhead" %}<h3>{{ b.html }}</h3>
+    {% elif b.type == "graphic" %}<img class="graphic" src="{{ b.src }}" alt="">
+    {% elif b.type == "meta" %}<p class="meta" style="margin-bottom:4mm"><span class="label">{{ b.label }}</span>{{ b.html }}</p>
+    {% endif %}
+  {% endfor %}
+  {% endif %}
+
+  {% if type_target %}<h2>{{ L.type_target }}</h2><div class="lines">{% for p in type_target %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
+
+  {% if assessment %}<h2>{{ L.assessment }}</h2>{% for p in assessment %}<p>{{ p }}</p>{% endfor %}{% endif %}
+
+  {% if note or weather %}
+  <div class="weather-block">
+    {% if note %}<p class="note-label">{{ L.note }}</p>{% for p in note %}<p>{{ p }}</p>{% endfor %}{% endif %}
+    {% if weather %}
+    <div class="weather">
+      {% for w in weather %}
+      <div class="weather-row">{% if w.prefix %}<span class="prefix">{{ w.prefix }}</span>{% endif %}<img src="{{ w.src }}" alt="{{ w.title }}"></div>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+  {% endif %}
+</div>
+</body>
+</html>

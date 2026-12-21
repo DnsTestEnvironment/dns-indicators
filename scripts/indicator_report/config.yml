@@ -1,0 +1,72 @@
+# Einstellungen für den Indikatorenbericht (Indikatorenblätter, Deckblatt, Auswahlseite)
+
+# Jahr auf dem Deckblatt und in der Fußzeile der Indikatorenblätter
+report_year: 2025
+
+# Sprachen; Grafiken liegen je Sprache in public/<graphics_dir>
+languages:
+  de:
+    graphics_dir: GrafikenDe
+    footer: "Statistisches Bundesamt, Nachhaltige Entwicklung, {year}"
+    cover_title: "Nachhaltige Entwicklung in Deutschland"
+    cover_subtitle: "Indikatorenbericht {year}"
+    cover_claim: "wissen.nutzen."
+    toc_title: "Inhalt"
+    labels:
+      notes: "Anmerkung(en):"
+      sources: "Datenquelle(n):"
+      definition: "Definition"
+      intention: "Intention"
+      targets: "Ziele"
+      content: "Inhalt und Entwicklung"
+      type_target: "Art der Ziele"
+      assessment: "Bewertung"
+      note: "Anmerkung:"
+    # Zwischenüberschriften in target_description
+    td_labels:
+      target: "Zielformulierung:"
+      assessment: "Bewertung:"
+      datastate: "Datenstand zum Zeitpunkt der Bewertung:"
+      note: "Anmerkung:"
+  en:
+    graphics_dir: GrafikenEn
+    footer: "Federal Statistical Office, Sustainable Development, {year}"
+    cover_title: "Sustainable Development in Germany"
+    cover_subtitle: "Indicator Report {year}"
+    cover_claim: "wissen.nutzen."
+    toc_title: "Contents"
+    labels:
+      notes: "Note(s):"
+      sources: "Data source(s):"
+      definition: "Definition"
+      intention: "Intention"
+      targets: "Targets"
+      content: "Content and progress"
+      type_target: "Type of targets"
+      assessment: "Assessment"
+      note: "Note:"
+    td_labels:
+      target: "Target formulation:"
+      assessment: "Assessment:"
+      datastate: "Data status at time of assessment:"
+      note: "Note:"
+
+# Kurztitel der Ziele (aus sdg-translations, global_goals.yml) und Farben
+goals:
+  1:  {color: "#e5243b", de: "Keine Armut", en: "No poverty"}
+  2:  {color: "#dda63a", de: "Kein Hunger", en: "Zero hunger"}
+  3:  {color: "#4c9f38", de: "Gesundheit und Wohlergehen", en: "Good health and well-being"}
+  4:  {color: "#c5192d", de: "Hochwertige Bildung", en: "Quality education"}
+  5:  {color: "#ff3a21", de: "Geschlechtergleichheit", en: "Gender equality"}
+  6:  {color: "#26bde2", de: "Sauberes Wasser und Sanitäreinrichtungen", en: "Clean water and sanitation"}
+  7:  {color: "#fcc30b", de: "Bezahlbare und saubere Energie", en: "Affordable and clean energy"}
+  8:  {color: "#a21942", de: "Menschenwürdige Arbeit und Wirtschaftswachstum", en: "Decent work and economic growth"}
+  9:  {color: "#fd6925", de: "Industrie, Innovation und Infrastruktur", en: "Industry, innovation and infrastructure"}
+  10: {color: "#dd1367", de: "Weniger Ungleichheiten", en: "Reduced inequalities"}
+  11: {color: "#fd9d24", de: "Nachhaltige Städte und Gemeinden", en: "Sustainable cities and communities"}
+  12: {color: "#bf8b2e", de: "Nachhaltige/r Konsum und Produktion", en: "Responsible consumption and production"}
+  13: {color: "#3f7e44", de: "Maßnahmen zum Klimaschutz", en: "Climate action"}
+  14: {color: "#0a97d9", de: "Leben unter Wasser", en: "Life below water"}
+  15: {color: "#56c02b", de: "Leben an Land", en: "Life on land"}
+  16: {color: "#00689d", de: "Frieden, Gerechtigkeit und starke Institutionen", en: "Peace, justice and strong institutions"}
+  17: {color: "#19486a", de: "Partnerschaften zur Erreichung der Ziele", en: "Partnerships for the goals"}
