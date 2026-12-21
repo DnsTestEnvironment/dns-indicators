@@ -1,5 +1,55 @@
 
 
 
-Create your own indicator report: select the indicators you want and download them as one PDF with cover page and table of contents.
+<p class="ir-intro">Create your own indicator report: select the indicators you want and download them as one PDF with cover page and table of contents.</p>
+<div id="indicator-report"><noscript>JavaScript</noscript></div>
+
+<style>
+  .ir-toolbar { position: sticky; top: 0; z-index: 5; background: #fff; display: flex; flex-wrap: wrap;
+                gap: .5rem; align-items: center; padding: .75rem 0; border-bottom: 1px solid #ddd; }
+  .ir-count { margin-left: auto; margin-right: .5rem; color: #555; }
+  .ir-status { min-height: 1.5em; margin: .5rem 0; font-weight: 600; }
+  .ir-goal { border: 0; border-top: 3px solid var(--goal); margin: 1.5rem 0 0; padding: .5rem 0 0; }
+  .ir-goal legend { display: flex; align-items: center; gap: .6rem; width: auto; border: 0; margin: 0;
+                    font-size: 1.15rem; font-weight: 700; color: var(--goal); }
+  .ir-goal legend label { margin: 0; cursor: pointer; }
+  .ir-goal-icon { width: 48px; height: 48px; }
+  .ir-list { list-style: none; padding: 0 0 0 calc(48px + .6rem); margin: .25rem 0 0; }
+  .ir-section { margin: .6rem 0 .2rem; font-size: .9rem; color: #555; }
+  .ir-item { display: flex; gap: .5rem; align-items: baseline; padding: .15rem 0; }
+  .ir-item label { font-weight: 400; margin: 0; cursor: pointer; }
+  .ir-code { display: inline-block; min-width: 5.5em; font-weight: 700; }
+  .ir-goal input[type=checkbox] { width: 1.1rem; height: 1.1rem; flex: 0 0 auto; }
+</style>
+
+<script src="/dns-indicators/assets/js/vendor/pdf-lib.min.js"></script>
+<script src="/dns-indicators/assets/js/vendor/fontkit.umd.min.js"></script>
+<script src="/dns-indicators/assets/js/indicator-report.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var texts = {
+      de: {
+        selectAll: 'Alle auswählen', selectNone: 'Auswahl aufheben', build: 'Bericht als PDF erstellen',
+        count: '{n} Indikatoren ausgewählt', working: 'Der Bericht wird erstellt …',
+        progress: 'Der Bericht wird erstellt … ({d} von {t})', done: 'Der Bericht wurde heruntergeladen.',
+        error: 'Beim Erstellen des Berichts ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.',
+        loadError: 'Die Liste der Indikatoren konnte nicht geladen werden.',
+        filename: 'Indikatorenbericht_{year}.pdf'
+      },
+      en: {
+        selectAll: 'Select all', selectNone: 'Clear selection', build: 'Create report as PDF',
+        count: '{n} indicators selected', working: 'Creating the report …',
+        progress: 'Creating the report … ({d} of {t})', done: 'The report has been downloaded.',
+        error: 'An error occurred while creating the report. Please try again.',
+        loadError: 'The list of indicators could not be loaded.',
+        filename: 'Indicator_Report_{year}.pdf'
+      }
+    };
+    IndicatorReport.init(document.getElementById('indicator-report'), {
+      lang: 'en',
+      baseUrl: '/dns-indicators',
+      texts: texts['en']
+    });
+  });
+</script>
  
