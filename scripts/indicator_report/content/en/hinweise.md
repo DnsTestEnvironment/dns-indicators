@@ -39,7 +39,7 @@ Targets that apply every year (for example "keep below the EU average") follow a
 
 ## Data status
 
-The indicator sheets reflect the status of [enter date]. More recent data may already be published at [www.dns-indikatoren.de/en](https://www.dns-indikatoren.de/en/); the date of the last update is shown there for each indicator.
+The indicator sheets reflect the status of July 2025. More recent data may already be published at [www.dns-indikatoren.de/en](https://www.dns-indikatoren.de/en/); the date of the last update is shown there for each indicator.
 
 ## Methodological notes
 

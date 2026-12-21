@@ -12,7 +12,7 @@ align_bottom: true
 Federal Statistical Office (Destatis)
 
 **Editor**
-[Name of editor]
+Section G25 - Monetary environmental-economic accounting & sustainability reporting
 
 **Layout**
 Federal Statistical Office (Destatis)

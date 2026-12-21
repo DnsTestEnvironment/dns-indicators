@@ -40,7 +40,7 @@ Für Ziele, die jedes Jahr gelten (zum Beispiel „unter dem EU-Durchschnitt hal
 
 ## Datenstand
 
-Die Indikatorenblätter geben den Stand von [Datum eintragen] wieder. Aktuellere Daten können bereits auf [www.dns-indikatoren.de](https://www.dns-indikatoren.de) veröffentlicht sein. Das Datum der letzten Aktualisierung steht dort bei jedem Indikator.
+Die Indikatorenblätter geben den Stand von Juli 2025 wieder. Aktuellere Daten können bereits auf [www.dns-indikatoren.de](https://www.dns-indikatoren.de) veröffentlicht sein. Das Datum der letzten Aktualisierung steht dort bei jedem Indikator.
 
 ## Methodische Hinweise
 

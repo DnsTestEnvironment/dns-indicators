@@ -14,7 +14,7 @@ align_bottom: true
 Statistisches Bundesamt (Destatis)
 
 **Redaktion**
-[Name der Redakteurin / des Redakteurs]
+Referat G25 - Monetäre Umweltökonomische Gesamtrechnungen & Nachhaltigkeitsberichterstattung
 
 **Gestaltung**
 Statistisches Bundesamt (Destatis)
