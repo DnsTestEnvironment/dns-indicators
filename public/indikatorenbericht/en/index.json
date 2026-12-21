@@ -1,0 +1,793 @@
+{
+ "language": "en",
+ "year": 2025,
+ "footer": "Federal Statistical Office, Sustainable Development, 2025",
+ "cover": "cover.pdf",
+ "toc_title": "Contents",
+ "goals": [
+  {
+   "goal": 1,
+   "title": "No poverty",
+   "color": "#e5243b",
+   "icon": "assets/img/goals/dns/en/1.png"
+  },
+  {
+   "goal": 2,
+   "title": "Zero hunger",
+   "color": "#dda63a",
+   "icon": "assets/img/goals/dns/en/2.png"
+  },
+  {
+   "goal": 3,
+   "title": "Good health and well-being",
+   "color": "#4c9f38",
+   "icon": "assets/img/goals/dns/en/3.png"
+  },
+  {
+   "goal": 4,
+   "title": "Quality education",
+   "color": "#c5192d",
+   "icon": "assets/img/goals/dns/en/4.png"
+  },
+  {
+   "goal": 5,
+   "title": "Gender equality",
+   "color": "#ff3a21",
+   "icon": "assets/img/goals/dns/en/5.png"
+  },
+  {
+   "goal": 6,
+   "title": "Clean water and sanitation",
+   "color": "#26bde2",
+   "icon": "assets/img/goals/dns/en/6.png"
+  },
+  {
+   "goal": 7,
+   "title": "Affordable and clean energy",
+   "color": "#fcc30b",
+   "icon": "assets/img/goals/dns/en/7.png"
+  },
+  {
+   "goal": 8,
+   "title": "Decent work and economic growth",
+   "color": "#a21942",
+   "icon": "assets/img/goals/dns/en/8.png"
+  },
+  {
+   "goal": 9,
+   "title": "Industry, innovation and infrastructure",
+   "color": "#fd6925",
+   "icon": "assets/img/goals/dns/en/9.png"
+  },
+  {
+   "goal": 10,
+   "title": "Reduced inequalities",
+   "color": "#dd1367",
+   "icon": "assets/img/goals/dns/en/10.png"
+  },
+  {
+   "goal": 11,
+   "title": "Sustainable cities and communities",
+   "color": "#fd9d24",
+   "icon": "assets/img/goals/dns/en/11.png"
+  },
+  {
+   "goal": 12,
+   "title": "Responsible consumption and production",
+   "color": "#bf8b2e",
+   "icon": "assets/img/goals/dns/en/12.png"
+  },
+  {
+   "goal": 13,
+   "title": "Climate action",
+   "color": "#3f7e44",
+   "icon": "assets/img/goals/dns/en/13.png"
+  },
+  {
+   "goal": 14,
+   "title": "Life below water",
+   "color": "#0a97d9",
+   "icon": "assets/img/goals/dns/en/14.png"
+  },
+  {
+   "goal": 15,
+   "title": "Life on land",
+   "color": "#56c02b",
+   "icon": "assets/img/goals/dns/en/15.png"
+  },
+  {
+   "goal": 16,
+   "title": "Peace, justice and strong institutions",
+   "color": "#00689d",
+   "icon": "assets/img/goals/dns/en/16.png"
+  },
+  {
+   "goal": 17,
+   "title": "Partnerships for the goals",
+   "color": "#19486a",
+   "icon": "assets/img/goals/dns/en/17.png"
+  }
+ ],
+ "indicators": [
+  {
+   "id": "1-1-ab",
+   "goal": 1,
+   "display": "1.1.a, b",
+   "name": "Material and social deprivation, as well as severe material and social deprivation",
+   "section": "Poverty",
+   "postulate": "Limiting poverty",
+   "file": "1-1-ab.pdf",
+   "pages": 4
+  },
+  {
+   "id": "2-1-a",
+   "goal": 2,
+   "display": "2.1.a",
+   "name": "Nitrogen surplus in agriculture",
+   "section": "Farming",
+   "postulate": "Environmentally sound production in our cultivated landscapes",
+   "file": "2-1-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "2-1-b",
+   "goal": 2,
+   "display": "2.1.b",
+   "name": "Organic farming",
+   "section": "Farming",
+   "postulate": "Environmentally sound production in our cultivated landscapes",
+   "file": "2-1-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "2-2",
+   "goal": 2,
+   "display": "2.2",
+   "name": "Support for good governance in attaining appropriate nutrition worldwide",
+   "section": "Food security",
+   "postulate": "Realising the right to food worldwide",
+   "file": "2-2.pdf",
+   "pages": 3
+  },
+  {
+   "id": "3-1-a",
+   "goal": 3,
+   "display": "3.1.a",
+   "name": "Mortality avoidable through prevention and treatment",
+   "section": "Health and nutrition",
+   "postulate": "Living healthy for longer",
+   "file": "3-1-a.pdf",
+   "pages": 4
+  },
+  {
+   "id": "3-1-cd",
+   "goal": 3,
+   "display": "3.1.c, d",
+   "name": "Smoking rate among adolescents and adults",
+   "section": "Health and nutrition",
+   "postulate": "Living healthy for longer",
+   "file": "3-1-cd.pdf",
+   "pages": 3
+  },
+  {
+   "id": "3-1-e",
+   "goal": 3,
+   "display": "3.1.e",
+   "name": "Obesity rate among children and adolescents",
+   "section": "Health and nutrition",
+   "postulate": "Living healthy for longer",
+   "file": "3-1-e.pdf",
+   "pages": 3
+  },
+  {
+   "id": "3-1-f",
+   "goal": 3,
+   "display": "3.1.f",
+   "name": "Obesity rate among adults",
+   "section": "Health and nutrition",
+   "postulate": "Living healthy for longer",
+   "file": "3-1-f.pdf",
+   "pages": 3
+  },
+  {
+   "id": "3-2-a",
+   "goal": 3,
+   "display": "3.2.a",
+   "name": "Emissions of air pollutants",
+   "section": "Air pollution",
+   "postulate": "Keeping the environment healthy",
+   "file": "3-2-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "3-2-b",
+   "goal": 3,
+   "display": "3.2.b",
+   "name": "Share of the population with excessive exposure to fine particulate matter (PM₂.₅)",
+   "section": "Air pollution",
+   "postulate": "Keeping the environment healthy",
+   "file": "3-2-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "3-3",
+   "goal": 3,
+   "display": "3.3",
+   "name": "Proportion of countries supported by Germany in pandemic prevention, preparedness, and response (PPR) that have made progress in the Global Health Security Index (GHSI), relative to the total number of countries supported by Germany in the area of PPR",
+   "section": "Global health",
+   "postulate": "Strengthening the global health architecture",
+   "file": "3-3.pdf",
+   "pages": 2
+  },
+  {
+   "id": "4-1-a",
+   "goal": 4,
+   "display": "4.1.a",
+   "name": "Early leavers from education and training",
+   "section": "Education",
+   "postulate": "Continuously improving education and vocational training",
+   "file": "4-1-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "4-1-b",
+   "goal": 4,
+   "display": "4.1.b",
+   "name": "Persons with a tertiary or post-secondary non-tertiary level of education",
+   "section": "Education",
+   "postulate": "Continuously improving education and vocational training",
+   "file": "4-1-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "4-1-c",
+   "goal": 4,
+   "display": "4.1.c",
+   "name": "Schools with an ESD label (Education for Sustainable Development)",
+   "section": "Education",
+   "postulate": "Promoting the anchoring of education for sustainable development in the education system",
+   "file": "4-1-c.pdf",
+   "pages": 3
+  },
+  {
+   "id": "4-2-ab",
+   "goal": 4,
+   "display": "4.2.a, b",
+   "name": "All-day care for children",
+   "section": "Prospects for families",
+   "postulate": "Improving the compatibility of work and family life",
+   "file": "4-2-ab.pdf",
+   "pages": 3
+  },
+  {
+   "id": "4-3-a",
+   "goal": 4,
+   "display": "4.3.a",
+   "name": "Participation in education and training",
+   "section": "Social situation and education",
+   "postulate": "Promoting mobility in education biographies",
+   "file": "4-3-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "4-3-b",
+   "goal": 4,
+   "display": "4.3.b",
+   "name": "Proportion of 17- and 18-year-olds with (aspired) university entrance qualification",
+   "section": "Social situation and education",
+   "postulate": "Promoting mobility in education biographies",
+   "file": "4-3-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "5-1-a",
+   "goal": 5,
+   "display": "5.1.a",
+   "name": "Gender pay gap",
+   "section": "Equality",
+   "postulate": "Promoting equality and a partnership-based division of responsibilities",
+   "file": "5-1-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "5-1-bc",
+   "goal": 5,
+   "display": "5.1.b, c",
+   "name": "Women in management positions in business and in the federal civil service",
+   "section": "Equality",
+   "postulate": "Promoting equality and a partnership-based division of responsibilities",
+   "file": "5-1-bc.pdf",
+   "pages": 4
+  },
+  {
+   "id": "5-1-d",
+   "goal": 5,
+   "display": "5.1.d",
+   "name": "Proportion of fathers receiving parental allowance",
+   "section": "Equality",
+   "postulate": "Promoting equality and a partnership-based division of responsibilities",
+   "file": "5-1-d.pdf",
+   "pages": 3
+  },
+  {
+   "id": "5-1-e",
+   "goal": 5,
+   "display": "5.1.e",
+   "name": "Average weekly working hours of all mothers and fathers",
+   "section": "Equality",
+   "postulate": "Promoting equality and a partnership-based division of responsibilities",
+   "file": "5-1-e.pdf",
+   "pages": 4
+  },
+  {
+   "id": "5-1-f",
+   "goal": 5,
+   "display": "5.1.f",
+   "name": "Vocational qualifications for women and girls through German development cooperation",
+   "section": "Equality",
+   "postulate": "Strengthening the economic participation of women globally",
+   "file": "5-1-f.pdf",
+   "pages": 3
+  },
+  {
+   "id": "5-1-g",
+   "goal": 5,
+   "display": "5.1.g",
+   "name": "Proportion of project funds allocated to gender equality in German development cooperation",
+   "section": "Equality",
+   "postulate": "Achieving equality and empower all women and girls",
+   "file": "5-1-g.pdf",
+   "pages": 2
+  },
+  {
+   "id": "6-1-a",
+   "goal": 6,
+   "display": "6.1.a",
+   "name": "Phosphorus in flowing waters",
+   "section": "Water quality",
+   "postulate": "Reducing the pollution of water with substances",
+   "file": "6-1-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "6-1-b",
+   "goal": 6,
+   "display": "6.1.b",
+   "name": "Nitrate in groundwater",
+   "section": "Water quality",
+   "postulate": "Reducing the pollution of water with substances",
+   "file": "6-1-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "6-2-ab",
+   "goal": 6,
+   "display": "6.2.a, b",
+   "name": "Development cooperation for access to drinking water and sanitation",
+   "section": "Development cooperation for drinking water and sanitation",
+   "postulate": "Better access to drinking water and sanitation worldwide, higher (safer) quality",
+   "file": "6-2-ab.pdf",
+   "pages": 3
+  },
+  {
+   "id": "7-1-ab",
+   "goal": 7,
+   "display": "7.1.a, b",
+   "name": "Final energy productivity and primary energy consumption",
+   "section": "Resource conservation",
+   "postulate": "Using resources economically and efficiently",
+   "file": "7-1-ab.pdf",
+   "pages": 4
+  },
+  {
+   "id": "7-2-a",
+   "goal": 7,
+   "display": "7.2.a",
+   "name": "Share of renewable energies in gross final energy consumption",
+   "section": "Renewable energies",
+   "postulate": "Strengthening a sustainable energy supply",
+   "file": "7-2-a.pdf",
+   "pages": 2
+  },
+  {
+   "id": "7-2-b",
+   "goal": 7,
+   "display": "7.2.b",
+   "name": "Share of electricity from renewable energy sources in gross electricity consumption",
+   "section": "Renewable energies",
+   "postulate": "Strengthening a sustainable energy supply",
+   "file": "7-2-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "8-1",
+   "goal": 8,
+   "display": "8.1",
+   "name": "Raw material input productivity",
+   "section": "Resource conservation",
+   "postulate": "Using resources economically and efficiently",
+   "file": "8-1.pdf",
+   "pages": 3
+  },
+  {
+   "id": "8-2-ab",
+   "goal": 8,
+   "display": "8.2.a, b",
+   "name": "Government deficit and structural deficit",
+   "section": "Government debt",
+   "postulate": "Consolidating public finances – Creating intergenerational equity",
+   "file": "8-2-ab.pdf",
+   "pages": 4
+  },
+  {
+   "id": "8-2-c",
+   "goal": 8,
+   "display": "8.2.c",
+   "name": "Government debt",
+   "section": "Government debt",
+   "postulate": "Consolidating public finances – Creating intergenerational equity",
+   "file": "8-2-c.pdf",
+   "pages": 3
+  },
+  {
+   "id": "8-3",
+   "goal": 8,
+   "display": "8.3",
+   "name": "Gross fixed capital formation in relation to gross domestic product (GDP) (investment ratio)",
+   "section": "Provision for future economic stability",
+   "postulate": "Creating favourable investment conditions – Securing long-term prosperity",
+   "file": "8-3.pdf",
+   "pages": 3
+  },
+  {
+   "id": "8-4",
+   "goal": 8,
+   "display": "8.4",
+   "name": "Gross domestic product (GDP) per capita",
+   "section": "Economic performance",
+   "postulate": "Combining greater economic output with environmental and social responsibility",
+   "file": "8-4.pdf",
+   "pages": 3
+  },
+  {
+   "id": "8-5-ab",
+   "goal": 8,
+   "display": "8.5.a, b",
+   "name": "Employment rate",
+   "section": "Employment",
+   "postulate": "Boosting employment levels",
+   "file": "8-5-ab.pdf",
+   "pages": 3
+  },
+  {
+   "id": "8-5-c",
+   "goal": 8,
+   "display": "8.5.c",
+   "name": "Collective bargaining coverage",
+   "section": "Employment",
+   "postulate": "Increasing social justice, strengthening fair and good wages",
+   "file": "8-5-c.pdf",
+   "pages": 3
+  },
+  {
+   "id": "8-6",
+   "goal": 8,
+   "display": "8.6",
+   "name": "Voluntary sustainability reporting by companies according to the German Sustainability Code (DNK)",
+   "section": "Sustainable and transparent corporate practices",
+   "postulate": "Globally responsible and transparent management",
+   "file": "8-6.pdf",
+   "pages": 3
+  },
+  {
+   "id": "9-1-a",
+   "goal": 9,
+   "display": "9.1.a",
+   "name": "Private and public expenditure on research and development",
+   "section": "Innovation",
+   "postulate": "Shaping the future sustainably with new solutions",
+   "file": "9-1-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "9-1-b",
+   "goal": 9,
+   "display": "9.1.b",
+   "name": "Rollout of broadband – Share of households with access to gigabit broadband services",
+   "section": "Innovation",
+   "postulate": "Shaping the future sustainably with new solutions",
+   "file": "9-1-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "10-1",
+   "goal": 10,
+   "display": "10.1",
+   "name": "Foreign school graduates",
+   "section": "Equal educational opportunities",
+   "postulate": "Improving educational success of foreigners in German schools",
+   "file": "10-1.pdf",
+   "pages": 3
+  },
+  {
+   "id": "10-2",
+   "goal": 10,
+   "display": "10.2",
+   "name": "Gini coefficient of income after social transfers",
+   "section": "Distributive justice",
+   "postulate": "Prevent excessive inequality within Germany",
+   "file": "10-2.pdf",
+   "pages": 4
+  },
+  {
+   "id": "11-1-a",
+   "goal": 11,
+   "display": "11.1.a",
+   "name": "Expansion of settlement and transport area",
+   "section": "Land use",
+   "postulate": "Using land sustainably",
+   "file": "11-1-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "11-1-c",
+   "goal": 11,
+   "display": "11.1.c",
+   "name": "Density of settlements",
+   "section": "Land use",
+   "postulate": "Using land sustainably",
+   "file": "11-1-c.pdf",
+   "pages": 3
+  },
+  {
+   "id": "11-2-a",
+   "goal": 11,
+   "display": "11.2.a",
+   "name": "Final energy consumption in goods transport",
+   "section": "Mobility",
+   "postulate": "Guaranteeing mobility – Protecting the environment",
+   "file": "11-2-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "11-2-b",
+   "goal": 11,
+   "display": "11.2.b",
+   "name": "Final energy consumption in passenger transport",
+   "section": "Mobility",
+   "postulate": "Guaranteeing mobility – Protecting the environment",
+   "file": "11-2-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "11-2-c",
+   "goal": 11,
+   "display": "11.2.c",
+   "name": "Accessibility of medium-sized and large cities by public transport",
+   "section": "Mobility",
+   "postulate": "Guaranteeing mobility – Protecting the environment",
+   "file": "11-2-c.pdf",
+   "pages": 3
+  },
+  {
+   "id": "11-3-a",
+   "goal": 11,
+   "display": "11.3.a",
+   "name": "Proportion of people with high housing costs",
+   "section": "Housing",
+   "postulate": "Affordable housing for all",
+   "file": "11-3-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "11-3-b",
+   "goal": 11,
+   "display": "11.3.b",
+   "name": "Accessibility of recreational green spaces in cities",
+   "section": "Housing",
+   "postulate": "Maintaining and improving quality of life, health and well-being in urban areas",
+   "file": "11-3-b.pdf",
+   "pages": 2
+  },
+  {
+   "id": "12-1-a",
+   "goal": 12,
+   "display": "12.1.a",
+   "name": "Market share of products certified by a state sustainability standard",
+   "section": "Sustainable consumption",
+   "postulate": "Making consumption environmentally and socially compatible",
+   "file": "12-1-a.pdf",
+   "pages": 4
+  },
+  {
+   "id": "12-1-b",
+   "goal": 12,
+   "display": "12.1.b",
+   "name": "Global environmental impact by private household consumption",
+   "section": "Sustainable consumption",
+   "postulate": "Making consumption environmentally and socially compatible",
+   "file": "12-1-b.pdf",
+   "pages": 5
+  },
+  {
+   "id": "12-2-a",
+   "goal": 12,
+   "display": "12.2.a",
+   "name": "Eco-Management and Audit Scheme (EMAS)",
+   "section": "Sustainable production",
+   "postulate": "Steadily increasing the proportion of sustainable production",
+   "file": "12-2-a.pdf",
+   "pages": 4
+  },
+  {
+   "id": "12-2-b",
+   "goal": 12,
+   "display": "12.2.b",
+   "name": "Sustainability-certified cultural and media institutions",
+   "section": "Sustainable production",
+   "postulate": "Reflecting values and production patterns",
+   "file": "12-2-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "12-3-abc",
+   "goal": 12,
+   "display": "12.3.a, b, c",
+   "name": "Sustainable procurement",
+   "section": "Sustainable procurement",
+   "postulate": "Giving shape to the public sector’s exemplary role in sustainable public procurement",
+   "file": "12-3-abc.pdf",
+   "pages": 8
+  },
+  {
+   "id": "12-4",
+   "goal": 12,
+   "display": "12.4",
+   "name": "Consumer debt",
+   "section": "Consumer debt",
+   "postulate": "Consumer debt – Avoid overloading consumers",
+   "file": "12-4.pdf",
+   "pages": 3
+  },
+  {
+   "id": "13-1-a",
+   "goal": 13,
+   "display": "13.1.a",
+   "name": "Greenhouse gas emissions",
+   "section": "Climate protection",
+   "postulate": "Reducing greenhouse gases",
+   "file": "13-1-a.pdf",
+   "pages": 3
+  },
+  {
+   "id": "13-1-b",
+   "goal": 13,
+   "display": "13.1.b",
+   "name": "International climate finance for the reduction of greenhouse gases and adaptation to climate change",
+   "section": "Climate protection",
+   "postulate": "Contribution to international climate finance",
+   "file": "13-1-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "14-1-a",
+   "goal": 14,
+   "display": "14.1.a",
+   "name": "Nitrogen input in coastal and marine waters – Nitrogen input via the inflows into the Baltic and North Seas",
+   "section": "Protecting the oceans",
+   "postulate": "Protecting and sustainably using oceans and marine resources",
+   "file": "14-1-a.pdf",
+   "pages": 4
+  },
+  {
+   "id": "14-1-b",
+   "goal": 14,
+   "display": "14.1.b",
+   "name": "Share of sustainably fished stocks of fish in the North and Baltic Seas",
+   "section": "Protecting the oceans",
+   "postulate": "Protecting and sustainably using oceans and marine resources",
+   "file": "14-1-b.pdf",
+   "pages": 3
+  },
+  {
+   "id": "15-1",
+   "goal": 15,
+   "display": "15.1",
+   "name": "Biodiversity and landscape quality",
+   "section": "Biodiversity",
+   "postulate": "Conserving species – Protecting habitats",
+   "file": "15-1.pdf",
+   "pages": 3
+  },
+  {
+   "id": "15-2",
+   "goal": 15,
+   "display": "15.2",
+   "name": "Eutrophication of ecosystems",
+   "section": "Ecosystems",
+   "postulate": "Protecting ecosystems, conserving ecosystem services and preserving habitats",
+   "file": "15-2.pdf",
+   "pages": 3
+  },
+  {
+   "id": "15-3",
+   "goal": 15,
+   "display": "15.3",
+   "name": "Degree of soil sealing",
+   "section": "Soil degradation",
+   "postulate": "Preserving soils and their ecosystem services",
+   "file": "15-3.pdf",
+   "pages": 3
+  },
+  {
+   "id": "15-4",
+   "goal": 15,
+   "display": "15.4",
+   "name": "Bilateral contributions from german international cooperation arrangements towards the protection, sustainable use and restoration of land (including forests)",
+   "section": "Sustainable land use",
+   "postulate": "Protecting, restoring and promoting sustainable use of land ecosystems",
+   "file": "15-4.pdf",
+   "pages": 5
+  },
+  {
+   "id": "16-2",
+   "goal": 16,
+   "display": "16.2",
+   "name": "Personnel trained by the Bundeswehr to strengthen small arms control and ammunition safety",
+   "section": "Peace and security",
+   "postulate": "Taking practical measures to combat proliferation, especially of small arms",
+   "file": "16-2.pdf",
+   "pages": 3
+  },
+  {
+   "id": "16-3-ab",
+   "goal": 16,
+   "display": "16.3.a, b",
+   "name": "Corruption Perceptions Index in Germany and in partner countries for German development cooperation",
+   "section": "Good governance",
+   "postulate": "Combating corruption",
+   "file": "16-3-ab.pdf",
+   "pages": 3
+  },
+  {
+   "id": "16-4",
+   "goal": 16,
+   "display": "16.4",
+   "name": "Financial Action Task Force (FATF) rating effectiveness",
+   "section": "Financial crime",
+   "postulate": "Prevent negative effects on the political order, the rule of law, the economy and society",
+   "file": "16-4.pdf",
+   "pages": 3
+  },
+  {
+   "id": "17-1",
+   "goal": 17,
+   "display": "17.1",
+   "name": "Official development assistance as a proportion of gross national income",
+   "section": "Development cooperation",
+   "postulate": "Supporting sustainable development",
+   "file": "17-1.pdf",
+   "pages": 3
+  },
+  {
+   "id": "17-2",
+   "goal": 17,
+   "display": "17.2",
+   "name": "Number of students and researchers from developing countries and least developed countries",
+   "section": "Knowledge transfer, especially in technical areas",
+   "postulate": "Sharing knowledge on an international scale",
+   "file": "17-2.pdf",
+   "pages": 3
+  },
+  {
+   "id": "17-3",
+   "goal": 17,
+   "display": "17.3",
+   "name": "Imports from least developed countries",
+   "section": "Opening markets",
+   "postulate": "Improving trade opportunities for developing countries",
+   "file": "17-3.pdf",
+   "pages": 3
+  }
+ ]
+}
