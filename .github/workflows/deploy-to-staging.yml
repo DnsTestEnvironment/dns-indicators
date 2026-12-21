@@ -39,7 +39,7 @@ jobs:
       run: |
         sudo apt-get update -qq
         sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 fonts-dejavu-core
-        pip install -q weasyprint jinja2 pyyaml pillow
+        pip install -q weasyprint jinja2 pyyaml pillow markdown
         python scripts/indicator_report/build_report.py --meta _report_data/meta --site . --out public/indikatorenbericht
         rm -rf _report_data
     - name: Build the site

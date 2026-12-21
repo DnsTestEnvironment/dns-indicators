@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<title>{{ title }}</title>
+<style>
+{{ css }}
+@page text { size: A4; margin: 30mm 25mm 26mm 25mm;
+  @bottom-left { content: "{{ footer if page_number else '' }}"; vertical-align: top; padding-top: 4.5mm;
+                 width: 120mm; font-family: "Fira Sans"; font-size: 10.5pt; } }
+.text { page: text; }
+.text.bottom { display: flex; flex-direction: column; justify-content: flex-end; height: 241mm; }
+.text h1 { display: block; color: #000; font-size: 20pt; margin: 0 0 6mm; }
+.text h2 { font-size: 12.5pt; margin: 6mm 0 1.5mm; }
+.text.bottom h2 { margin-top: 0; }
+.text p { margin: 0 0 3mm; }
+.text ul { margin: 0 0 3mm; padding-left: 5mm; }
+.text li { margin-bottom: 1mm; }
+.text.bottom { font-size: 10pt; }
+.weather-legend > div { display: flex; align-items: center; gap: 5mm; margin: 0 0 3mm; break-inside: avoid; }
+.weather-legend img { width: 14mm; height: auto; flex: 0 0 auto; }
+.weather-legend p { margin: 0; }
+</style>
+</head>
+<body>
+<div class="text{% if align_bottom %} bottom{% endif %}"><div>
+{{ body }}
+</div></div>
+</body>
+</html>

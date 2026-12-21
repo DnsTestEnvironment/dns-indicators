@@ -20,6 +20,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+import markdown
 import yaml
 from jinja2 import Environment, FileSystemLoader
 from PIL import Image
@@ -262,7 +263,18 @@ def logo_part(src, side, tmp, name):
     # Trennstrich: Spalte im mittleren Bereich, die über fast die ganze Höhe dunkel ist
     best = max(range(int(w * 0.3), int(w * 0.7)),
                key=lambda x: sum(dark(x, y) for y in range(0, h, 4)))
-    box = (best + int(h * 0.15), 0, w, h) if side == "right" else (0, 0, best - int(h * 0.15), h)
+    def heavy(x):
+        return sum(dark(x, y) for y in range(0, h, 4)) > (h / 4) * 0.6
+    if side == "right":
+        x = best
+        while x < w - 1 and heavy(x):  # Strich überspringen
+            x += 1
+        box = (x + 1, 0, w, h)
+    else:
+        x = best
+        while x > 0 and heavy(x):
+            x -= 1
+        box = (0, 0, x, h)
     part = im.crop(box)
     part = part.crop(part.getbbox())
     part.save(out)
@@ -311,6 +323,25 @@ def main():
             dns_logo=logo_part(site / "assets/img" / lang / "DNS_logo.png", "right", tmp, f"dns-{lang}"))
         HTML(string=cover_html, base_url=str(site)).write_pdf(out / "cover.pdf")
 
+        # Textseiten aus content/<lang>/*.md (Impressum, Hinweise für Leserinnen und Leser)
+        index["front"] = []
+        for mdfile in sorted((HERE / "content" / lang).glob("*.md")):
+            raw = mdfile.read_text(encoding="utf-8").split("---", 2)
+            fm, text = yaml.safe_load(raw[1]) or {}, raw[2]
+            body = markdown.markdown(text, extensions=["nl2br", "sane_lists"])
+            page_html = env.get_template("textpage.html").render(
+                css=css, lang=lang, title=fm.get("title", mdfile.stem), body=body, footer=footer,
+                page_number=fm.get("page_number", True), align_bottom=fm.get("align_bottom", False))
+            doc = HTML(string=page_html, base_url=site.as_uri() + "/").render()
+            doc.write_pdf(out / f"{mdfile.stem}.pdf")
+            index["front"].append({"id": mdfile.stem, "title": fm.get("title", mdfile.stem),
+                                   "file": f"{mdfile.stem}.pdf", "pages": len(doc.pages),
+                                   "toc": bool(fm.get("toc", True)),
+                                   "page_number": bool(fm.get("page_number", True)),
+                                   "order": fm.get("order", 99)})
+            print(f"{lang} {mdfile.stem}: {len(doc.pages)} Seiten")
+        index["front"].sort(key=lambda f: f["order"])
+
         indicators = sorted(load_indicators(args.meta, lang), key=lambda d: sort_key(d["_stem"]))
         for d in indicators:
             stem = d["_stem"]
@@ -319,6 +350,14 @@ def main():
                 continue
             g = cfg["goals"][goal]
             graphics = find_graphics(site, lcfg, stem, warnings)
+            entry = {"id": stem, "goal": goal, "display": strip_tags(d.get("indicator_display")),
+                     "name": strip_tags(d.get("indicator_name") or d.get("national_indicator_available")),
+                     "section": strip_tags(d.get("section")), "postulate": strip_tags(d.get("postulate"))}
+            if not graphics["main"] and not graphics["sub"]:
+                # ohne Grafik kein Indikatorenblatt: auf der Auswahlseite ausgegraut
+                entry["available"] = False
+                index["indicators"].append(entry)
+                continue
             body, note = assessment(d, lcfg)
             ctx = dict(
                 css=css, lang=lang, L=lcfg["labels"], footer=footer,
@@ -340,15 +379,13 @@ def main():
             doc.write_pdf(out / f"{stem}.pdf")
             pages = len(doc.pages)
             print(f"{lang} {stem}: {pages} Seiten")
-            index["indicators"].append({
-                "id": stem, "goal": goal, "display": strip_tags(d.get("indicator_display")),
-                "name": strip_tags(ctx["name"]), "section": strip_tags(ctx["section"]),
-                "postulate": strip_tags(ctx["postulate"]), "file": f"{stem}.pdf", "pages": pages})
+            entry.update({"available": True, "file": f"{stem}.pdf", "pages": pages})
+            index["indicators"].append(entry)
 
         for goal in sorted({i["goal"] for i in index["indicators"]}):
             index["goals"].append({"goal": goal, "title": cfg["goals"][goal][lang],
                                    "color": cfg["goals"][goal]["color"],
-                                   "icon": f"assets/img/goals/dns/{lang}/{goal}.png"})
+                                   "icon": f"assets/img/goals/solo_invertiert/SDG_{goal:02d}_invertiert.png"})
         (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1),
                                         encoding="utf-8")
 
