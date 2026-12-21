@@ -24,6 +24,24 @@ jobs:
       uses: rlespinasse/github-slug-action@v3.x
     - name: Set the REPOSITORY_URL_SITE environment variable
       run: echo "REPOSITORY_URL_SITE=https://github.com/$GITHUB_REPOSITORY" >> $GITHUB_ENV
+    # --- Indikatorenbericht: Indikatorenblätter (PDF) aus den md-Dateien erzeugen ---
+    - name: Check out the data repository (md files)
+      uses: actions/checkout@v4
+      with:
+        repository: DnsTestEnvironment/dns-data
+        ref: develop
+        path: _report_data
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Build indicator sheets
+      run: |
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 fonts-dejavu-core
+        pip install -q weasyprint jinja2 pyyaml pillow
+        python scripts/indicator_report/build_report.py --meta _report_data/meta --site . --out public/indikatorenbericht
+        rm -rf _report_data
     - name: Build the site
       run: |
         gem install bundler -v 2.4.22

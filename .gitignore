@@ -13,3 +13,6 @@ Gemfile.lock
 deploy_key*
 deploy_key*.pub
 *.keybase
+
+# Indikatorenbericht: wird beim Deploy erzeugt
+public/indikatorenbericht/
