@@ -123,8 +123,10 @@
           it.target = it.front._first;
         } else if (it.type === 'goal') {
           var g = goals[it.goal];
-          p.drawText(it.goal + ' ' + g.title, { x: PAGE.left, y: it.y, size: 12, font: bold,
-                                                color: hexToRgb(rgb, g.color) });
+          // Zielnummer in der Code-Spalte, Zielname bündig mit den Indikatornamen
+          var gColor = hexToRgb(rgb, g.color);
+          p.drawText(String(it.goal), { x: PAGE.left, y: it.y, size: 12, font: bold, color: gColor });
+          p.drawText(g.title, { x: PAGE.left + codeWidth, y: it.y, size: 12, font: bold, color: gColor });
         } else {
           p.drawText(it.ind.display, { x: PAGE.left, y: it.y, size: size, font: bold, color: black });
           it.lines.forEach(function (line, k) {
@@ -240,7 +242,7 @@
         list.appendChild(el('li', available ? { class: 'ir-item' } :
                             { class: 'ir-item ir-disabled', title: T.notAvailable }, [
           cb, el('label', { for: 'ir-' + ind.id }, [
-            el('span', { class: 'ir-code', text: ind.display }), document.createTextNode(' ' + ind.name)
+            el('span', { class: 'ir-code', text: ind.display }), el('span', { class: 'ir-name', text: ind.name })
           ])
         ]));
       });
