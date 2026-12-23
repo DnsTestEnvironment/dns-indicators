@@ -148,7 +148,7 @@ var translations = {
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
         <link rel="stylesheet" href="https://cdn.datatables.net/fixedcolumns/3.2.3/css/fixedColumns.dataTables.min.css" crossorigin="">
-        <link rel="stylesheet" href="/dns-indicators/assets/css/style.css?v=20261222091745">
+        <link rel="stylesheet" href="/dns-indicators/assets/css/style.css?v=20261223082322">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -529,7 +529,7 @@ data-event-label="high"
   data-geocoderegex=""
   data-showmap="false"
   data-startvalues="[{&quot;field&quot;:&quot;Time series&quot;,&quot;value&quot;:&quot;&lt;u&gt;Time series of the indicator:&lt;/u&gt; Total&quot;},{&quot;field&quot;:&quot;Time series&quot;,&quot;value&quot;:&quot;Forest sub-indicator&quot;},{&quot;field&quot;:&quot;Time series&quot;,&quot;value&quot;:&quot;Settlements sub-indicator&quot;},{&quot;field&quot;:&quot;Time series&quot;,&quot;value&quot;:&quot;Farmland sub-indicator&quot;},{&quot;field&quot;:&quot;Time series&quot;,&quot;value&quot;:&quot;Inland waters sub-indicator&quot;},{&quot;field&quot;:&quot;Time series&quot;,&quot;value&quot;:&quot;&lt;u&gt;Additional time series:&lt;/u&gt; Coasts/seas&quot;}]"
-  data-graphlimits="null"
+  data-graphlimits="[{&quot;lowest_maximum&quot;:120.0}]"
   data-stackeddisaggregation=""
   data-fill="false"
   data-fillabove=""
@@ -539,7 +539,7 @@ data-event-label="high"
   data-mixedtypes="[{&quot;field&quot;:&quot;Time series&quot;,&quot;value&quot;:&quot;&lt;u&gt;Time series of the indicator:&lt;/u&gt; Total&quot;,&quot;type&quot;:&quot;bar&quot;}]"
   data-graphannotations="[{&quot;value&quot;:100,&quot;label&quot;:{&quot;content&quot;:&quot;Target 2030&quot;,&quot;position&quot;:&quot;left&quot;,&quot;backgroundColor&quot;:&quot;transparent&quot;,&quot;color&quot;:&quot;transparent&quot;},&quot;preset&quot;:&quot;target_line&quot;,&quot;borderColor&quot;:&quot;transparent&quot;}]"
   data-graphtargetlines="null"
-  data-graphtargetpoints="[{&quot;type&quot;:&quot;box&quot;,&quot;xMin&quot;:34.646,&quot;xMax&quot;:35.354,&quot;yMin&quot;:0,&quot;yMax&quot;:100,&quot;borderColor&quot;:&quot;#337319&quot;,&quot;backgroundColor&quot;:&quot;transparent&quot;,&quot;borderDash&quot;:[1,0],&quot;borderWidth&quot;:2,&quot;preset&quot;:&quot;target_points&quot;},{&quot;type&quot;:&quot;label&quot;,&quot;xValue&quot;:33.8,&quot;yValue&quot;:110.0,&quot;backgroundColor&quot;:&quot;transparent&quot;,&quot;content&quot;:[&quot;Target:&quot;,&quot;100&quot;],&quot;font&quot;:{&quot;size&quot;:14},&quot;borderColor&quot;:&quot;transparent&quot;}]"
+  data-graphtargetpoints="[{&quot;type&quot;:&quot;box&quot;,&quot;targetBar&quot;:true,&quot;xMin&quot;:34.646,&quot;xMax&quot;:35.354,&quot;yMin&quot;:0,&quot;yMax&quot;:100,&quot;borderColor&quot;:&quot;#337319&quot;,&quot;backgroundColor&quot;:&quot;transparent&quot;,&quot;borderDash&quot;:[1,0],&quot;borderWidth&quot;:2,&quot;preset&quot;:&quot;target_points&quot;},{&quot;type&quot;:&quot;label&quot;,&quot;xValue&quot;:34.8,&quot;yValue&quot;:110.0,&quot;backgroundColor&quot;:&quot;transparent&quot;,&quot;content&quot;:[&quot;Target:&quot;,&quot;100&quot;],&quot;font&quot;:{&quot;size&quot;:14},&quot;borderColor&quot;:&quot;transparent&quot;}]"
   data-graphtargetlabels="null"
   data-graphseriesbreaks="null"
   data-grapherrorbars="null"
@@ -1119,7 +1119,7 @@ data-event-label="Change to indicator.sources tab"
             <th scope="row" style="min-width:130px;">Assessment </th>
             <td>
               
-                <p><a href="https://dnsTestEnvironment.github.io/dns-indicators/en/status"><img src="https://sdg-indikatoren.de/public/Wettersymbole/Blitz.png" title="In 2019 the distance to the target was constantly high or had increased. Thus, the indicator did not develop in the desired direction." alt="Weathersymbol: Thuder strom" /></a></p>
+                <p><a href="https://dnsTestEnvironment.github.io/dns-indicators/en/status"><img src="https://sdg-indikatoren.de/public/Wettersymbole/Blitz.png" title="In 2019 the distance to the target was constantly high or had increased. Thus, the indicator did not develop in the desired direction." alt="Weathersymbol: Thunderstorm" /></a></p>
 
               
             </td>
@@ -3625,7 +3625,7 @@ data-event-label="Change to indicator.sources tab"
             <th scope="row" style="min-width:130px;"> </th>
             <td>
               
-                <p><a href="https://www.bfn.de/en.html" target="_blank" onclick="return confirm_alert('the Federal Agency for Nature Conservation', 'En')"><img src="https://dnsTestEnvironment.github.io/dns-indicators/public/OrgImgEn/bfn.png" alt="Federal Agency for Nature Conservation" title=" Click here to visit the homepage of the organizationFederal Agency for Nature Conservation" style="height:80px; width:auto; max-width:100%; object-fit:contain; border:transparent" /></a></p>
+                <p><a href="https://www.bfn.de/en.html" target="_blank" onclick="return confirm_alert('the Federal Agency for Nature Conservation', 'En')"><img src="https://dnsTestEnvironment.github.io/dns-indicators/public/OrgImgEn/bfn.png" alt="Federal Agency for Nature Conservation" title=" Click here to visit the homepage of the organization Federal Agency for Nature Conservation" style="height:80px; width:auto; max-width:100%; object-fit:contain; border:transparent" /></a></p>
 
               
             </td>
@@ -3883,12 +3883,12 @@ data-event-label="Change to indicator.sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/dns-indicators/assets/js/sdg.js?v=20261222091745'></script>
+<script src='/dns-indicators/assets/js/sdg.js?v=20261223082322'></script>
 
 
     
     
-    <script src="/dns-indicators/assets/js/custom.js?v=20261222091745"></script><script>
+    <script src="/dns-indicators/assets/js/custom.js?v=20261223082322"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

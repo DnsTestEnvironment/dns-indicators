@@ -4457,6 +4457,8 @@ opensdg.chartTypes.base = function(info) {
             }
             // Now add any more annotation config.
             $.extend(true, annotation, annotationOverrides);
+            // DNS: Zielboxen in Balkendiagrammen so breit wie die Balken zeichnen.
+            applyTargetBar(annotation);
             // Default to horizontal lines.
             if (!annotation.mode && annotation.type === 'line' && annotation.preset !== 'error_bar') {
                 annotation.mode = 'horizontal';
@@ -4577,6 +4579,61 @@ opensdg.chartTypes.base = function(info) {
     }
 
     return config;
+}
+
+/**
+ * Zielbox (graph_target_points mit type: box und targetBar: true) an den Balken ausrichten.
+ *
+ * Die Breite der Balken hängt von Chart.js ab (categoryPercentage, barPercentage,
+ * maxBarThickness, Anzahl der Balken je Jahr). Statt sie vorab zu schätzen, werden
+ * xMin/xMax beim Zeichnen aus einem tatsächlich gezeichneten Balken übernommen.
+ * xMin/xMax aus der md-Datei bleiben als Ersatzwert, falls kein Balken da ist.
+ */
+function targetBarEdge(center, fallbackHalf, side) {
+  return function(ctx) {
+    var chart = ctx.chart;
+    var scale = chart && chart.scales ? chart.scales.x : null;
+    var fallback = center + side * fallbackHalf;
+    if (!scale || typeof scale.getPixelForValue !== 'function') {
+      return fallback;
+    }
+    var unit = Math.abs(scale.getPixelForValue(1) - scale.getPixelForValue(0));
+    if (!unit) {
+      return fallback;
+    }
+    var metas = chart.getSortedVisibleDatasetMetas();
+    for (var m = 0; m < metas.length; m++) {
+      var meta = metas[m];
+      if (meta.type !== 'bar') {
+        continue;
+      }
+      for (var i = 0; i < meta.data.length; i++) {
+        var el = meta.data[i];
+        var parsed = meta.controller.getParsed(i);
+        if (!el || !parsed || parsed.y === null || isNaN(parsed.y)) {
+          continue;
+        }
+        var props = el.getProps(['x', 'width'], true);
+        if (!isFinite(props.width) || props.width <= 0) {
+          continue;
+        }
+        var offset = (props.x - scale.getPixelForValue(parsed.x)) / unit;
+        return center + offset + side * props.width / 2 / unit;
+      }
+    }
+    return fallback;
+  };
+}
+
+function applyTargetBar(annotation) {
+  if (annotation.type === 'box' && annotation.targetBar &&
+      typeof annotation.xMin === 'number' && typeof annotation.xMax === 'number') {
+    var center = (annotation.xMin + annotation.xMax) / 2;
+    var half = (annotation.xMax - annotation.xMin) / 2;
+    annotation.xMin = targetBarEdge(center, half, -1);
+    annotation.xMax = targetBarEdge(center, half, 1);
+  }
+  return annotation;
 }
 
   opensdg.chartTypes.line = function(info) {
