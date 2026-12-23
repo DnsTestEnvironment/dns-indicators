@@ -92,12 +92,15 @@ def paragraphs(s):
 
 
 def footnotes(d):
-    raw = d.get("data_footnotes") or d.get("data_footnote")
+    """Anmerkungen für den Bericht: data_footnotes_report (ohne [nur Web], inkl. [nur Bericht]
+    und zeitreihenspezifischer Fußnoten), sonst die Fußnoten der Website."""
+    raw = d.get("data_footnotes_report") or d.get("data_footnotes") or d.get("data_footnote")
     if not raw:
         return ""
     items = [p.strip() for p in re.split(r"<br\s*/?>", clean(raw)) if p.strip()]
-    items = [re.sub(r"^•\s*", "", p) for p in items]
-    return " – ".join(items)
+    # Aufzählungszeichen und eingerückte Unterpunkte ("&nbsp;&nbsp;- …") vereinheitlichen
+    items = [re.sub(r"^(?:•|&nbsp;|\u00a0|\s|-)*", "", p) for p in items]
+    return " – ".join(i for i in items if i)
 
 
 def sources(d):
