@@ -94,7 +94,11 @@ def paragraphs(s):
 def footnotes(d):
     """Anmerkungen für den Bericht: data_footnotes_report (ohne [nur Web], inkl. [nur Bericht]
     und zeitreihenspezifischer Fußnoten), sonst die Fußnoten der Website."""
-    raw = d.get("data_footnotes_report") or d.get("data_footnotes") or d.get("data_footnote")
+    return format_footnotes(d.get("data_footnotes_report") or d.get("data_footnotes") or d.get("data_footnote"))
+
+
+def format_footnotes(raw):
+    """Fußnoten (durch <br> getrennt) als eine Zeile, getrennt durch Gedankenstriche."""
     if not raw:
         return ""
     items = [p.strip() for p in re.split(r"<br\s*/?>", clean(raw)) if p.strip()]
@@ -142,6 +146,12 @@ def content_blocks(d, stem, graphics, lang_cfg):
                 key = f"{code.group(1)}-{code.group(2)}-{code.group(3)}"
                 if key in graphics.get("sub", {}):
                     blocks.append({"type": "graphic", "src": graphics["sub"][key]})
+                    # Fußnoten dieses Teilindikators (data_footnotes_report_by_indicator)
+                    part = ".".join(code.groups())
+                    for entry in d.get("data_footnotes_report_by_indicator") or []:
+                        if str(entry.get("indicator", "")).strip() == part and entry.get("value"):
+                            blocks.append({"type": "meta", "label": lang_cfg["labels"]["notes"],
+                                           "html": format_footnotes(entry["value"])})
                     if sources(d):
                         blocks.append({"type": "meta", "label": lang_cfg["labels"]["sources"],
                                        "html": sources(d)})
